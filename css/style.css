@@ -1917,6 +1917,25 @@ button {
   font-family: "sharp_grotesksemibold_20";
   line-height: 1.5;
 }
+.founder-story .story h2 {
+  font-size: 22px;
+  line-height: 1.4;
+  margin: 10px 0 20px;
+}
+.founder-story .story ul {
+  margin: 0 0 30px 1.25em;
+  font-size: 18px;
+  line-height: 1.75;
+}
+.founder-story .story li {
+  margin-bottom: 12px;
+}
+@media (max-width: 768px) {
+  .founder-story .story ul {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+}
 
 .portfolio-page {
   padding: 0;
