@@ -11,6 +11,13 @@
       }
     },
     {
+      "src": "/astrobase_founder_story(\\.html)?",
+      "status": 308,
+      "headers": {
+        "Location": "/thesis"
+      }
+    },
+    {
       "src": "/(.*)",
       "missing": [
         {
