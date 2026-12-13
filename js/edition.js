@@ -46,6 +46,9 @@
   });
 
   const article = document.querySelector('.founder-story');
+  const companies = document.querySelector('.home #companies');
+  const theme = document.querySelector('meta[name="theme-color"]');
+  const lightColor = theme?.content;
   const progress = document.createElement('div');
   if (article) {
     progress.className = 'reading-progress';
@@ -64,6 +67,16 @@
   }
   function updateHeader() {
     header.classList.toggle('scrolled', scrollY > 4);
+    if (companies) {
+      // Follow the section under the viewport midpoint in either scroll direction.
+      const { top, bottom } = companies.getBoundingClientRect();
+      const midpoint = (innerHeight + header.offsetHeight) / 2;
+      const dark = top <= midpoint && bottom > midpoint;
+      if (dark !== document.body.classList.contains('companies-in-view')) {
+        document.body.classList.toggle('companies-in-view', dark);
+        if (theme) theme.content = dark ? '#000000' : lightColor;
+      }
+    }
     if (article) {
       const distance = Math.max(1, article.offsetTop + article.offsetHeight - innerHeight);
       progress.style.transform = `scaleX(${Math.max(0, Math.min(1, scrollY / distance))})`;
@@ -72,6 +85,11 @@
   updateHeader();
   window.addEventListener('scroll', updateHeader, { passive: true });
   window.addEventListener('resize', updateHeader);
+  if (companies) {
+    const resize = new ResizeObserver(updateHeader);
+    resize.observe(companies);
+    resize.observe(document.querySelector('.cover'));
+  }
 
   // Native dialogs supply focus containment, Escape and focus restoration.
   document.querySelectorAll('.overlay dialog').forEach(dialog => {
