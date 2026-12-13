@@ -46,7 +46,7 @@
   /* Skip to main content */
 
   function navbarOffset() {
-    var bar = document.querySelector('.directory .wrapper, .site-header, .page-header, .allstars-navbar, .fnf-navbar, .navbar');
+    var bar = document.querySelector('.site-header, .page-header, .allstars-navbar, .fnf-navbar, .navbar');
     if (!bar || !visible(bar)) return 0;
     var pos = getComputedStyle(bar).position;
     if (pos !== 'fixed' && pos !== 'sticky') return 0; // only a pinned bar covers content

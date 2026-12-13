@@ -28,16 +28,6 @@
       "mitigate": {
         "action": "deny"
       }
-    },
-    {
-      "src": "/staging",
-      "has": [
-        {
-          "type": "host",
-          "value": "^allincapitalwebsite-[a-z0-9-]+-all-in-capital\\.vercel\\.app$"
-        }
-      ],
-      "dest": "/"
     }
   ],
   "headers": [

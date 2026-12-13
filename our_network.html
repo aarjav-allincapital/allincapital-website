@@ -12,30 +12,44 @@
 	<link rel="manifest" href="site.webmanifest">
 	<link rel="mask-icon" href="safari-pinned-tab.svg" color="#ff534f">
 	<meta name="msapplication-TileColor" content="#da532c">
-	<meta name="theme-color" content="#f5f4ef">
+	<meta name="theme-color" content="#ffffff">
 
 	<!-- CSS -->
+	<link rel="stylesheet" href="css/owl.carousel.min.css">
+	<link rel="stylesheet" href="css/owl.theme.default.min.css">
+
+	<link rel="stylesheet" href="css/style.css" />
 	<link rel="stylesheet" href="css/accessibility.css" />
 
 	<title>All In</title>
-	<link rel="preload" href="/fonts/dm-sans/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-	<link rel="stylesheet" href="/css/edition.css">
-	<script defer src="/js/edition.js"></script>
 </head>
 
-<body class="edition our_network">
+<body>
 	<a class="skip-link" href="#main-content">Skip to main content</a>
-	<header class="site-header" id="navbar">
-		<a href="/" class="site-brand" aria-label="All In Capital home"><img src="/images/logo.svg" alt="" width="101" height="51"></a>
-		<nav aria-label="Main" class="site-links">
-			<a href="/portfolio">Portfolio</a>
-			<a href="/#approach">Approach</a>
-			<a href="/#team">Team</a>
-			<a href="/thesis">Thesis</a>
-			<a href="https://allindiacapital.substack.com/" target="_blank" rel="noopener noreferrer">Blog <span aria-hidden="true">↗</span></a>
-		</nav>
-		<a class="site-action" href="/apply_now">Apply <span aria-hidden="true">↗</span></a>
-		<button class="directory-trigger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span></button>
+	<header class="page-header">
+		<div class="container centered">
+			<a href="/" aria-label="All In Capital, home"><img src="images/logo.svg" alt="" /></a>
+		</div>
+		<div id="menu" role="navigation" aria-label="Main">
+			<div class="menu">
+				<ul class="main-links">
+					<li><a href="portfolio">Portfolio</a></li>
+					<li><a href="https://allindiacapital.substack.com/" target="_blank">Blog</a></li>
+					<li><a href="apply_now#faqs">FAQs</a></li>
+					<!--<li><a href="allstars">AllStars</a></li>-->
+					<li><a href="https://allstars.allincapital.vc">AllStars</a></li>
+					<li><a href="https://founders.allincapital.vc/jobs" target="_blank" rel="noopener noreferrer">Jobs</a></li>
+				</ul>
+				<ul class="social-icons">
+					<li><a href="https://instagram.com/allin_capital?igshid=YmMyMTA2M2Y=" target="_blank" aria-label="All In Capital on Instagram"><img
+								src="images/icon-instagram.svg" alt="" /></a></li>
+					<li><a href="https://twitter.com/All_IN_Capital" target="_blank" aria-label="All In Capital on X (Twitter)"><img src="images/icon-twitter.svg"
+								alt="" /></a></li>
+					<li><a href="https://www.linkedin.com/company/all-india-capital/" target="_blank" aria-label="All In Capital on LinkedIn"><img
+								src="images/icon-linkedin.svg" alt="" /></a></li>
+				</ul>
+			</div>
+		</div>
 	</header>
 
 	<main id="main-content" tabindex="-1">
@@ -47,7 +61,7 @@
 				<ul class="partners-list">
 					<li>
 						<a href="#partnerbio-02" rel="modal:open">
-							<img loading="lazy" src="images/partner-img-02@1x.png"
+							<img src="images/partner-img-02@1x.png"
 								srcset="images/partner-img-02@3x.png 360w, images/partner-img-02@2x.png 240w, images/partner-img-02@1x.png 120w"
 								alt="Vidit Aatrey" type="image/png" sizes="120px" />
 							<h2>Vidit Aatrey</h2>
@@ -56,7 +70,7 @@
 					</li>
 					<li>
 						<a href="#partnerbio-03" rel="modal:open">
-							<img loading="lazy" src="images/partner-img-03@1x.png"
+							<img src="images/partner-img-03@1x.png"
 								srcset="images/partner-img-03@3x.png 360w, images/partner-img-03@2x.png 240w, images/partner-img-03@1x.png 120w"
 								alt="Aprameya Radhakrishna" type="image/png" sizes="120px" />
 							<h2>Aprameya Radhakrishna</h2>
@@ -65,7 +79,7 @@
 					</li>
 					<li>
 						<a href="#partnerbio-04" rel="modal:open">
-							<img loading="lazy" src="images/partner-img-04@1x.png"
+							<img src="images/partner-img-04@1x.png"
 								srcset="images/partner-img-04@3x.png 360w, images/partner-img-04@2x.png 240w, images/partner-img-04@1x.png 120w"
 								alt="Srikrishnan Ganesha" type="image/png" sizes="120px" />
 							<h2>Srikrishnan Ganesha</h2>
@@ -74,7 +88,7 @@
 					</li>
 					<li>
 						<a href="#partnerbio-05" rel="modal:open">
-							<img loading="lazy" src="images/partner-img-05@1x.png"
+							<img src="images/partner-img-05@1x.png"
 								srcset="images/partner-img-05@3x.png 360w, images/partner-img-05@2x.png 240w, images/partner-img-05@1x.png 120w"
 								alt="Farooq Adam" type="image/png" sizes="120px" />
 							<h2>Farooq Adam</h2>
@@ -83,7 +97,7 @@
 					</li>
 					<li>
 						<a href="#partnerbio-06" rel="modal:open">
-							<img loading="lazy" src="images/partner-img-06@1x.png"
+							<img src="images/partner-img-06@1x.png"
 								srcset="images/partner-img-06@3x.png 360w, images/partner-img-06@2x.png 240w, images/partner-img-06@1x.png 120w"
 								alt="Shubh Malhotra" type="image/png" sizes="120px" />
 							<h2>Shubh Malhotra</h2>
@@ -92,7 +106,7 @@
 					</li>
 					<li>
 						<a href="#partnerbio-07" rel="modal:open">
-							<img loading="lazy" src="images/partner-img-07@1x.png"
+							<img src="images/partner-img-07@1x.png"
 								srcset="images/partner-img-07@3x.png 360w, images/partner-img-07@2x.png 240w, images/partner-img-07@1x.png 120w"
 								alt="Harsh Shah" type="image/png" sizes="120px" />
 							<h2>Harsh Shah</h2>
@@ -101,7 +115,7 @@
 					</li>
 					<li>
 						<a href="#partnerbio-08" rel="modal:open">
-							<img loading="lazy" src="images/partner-img-08@1x.png"
+							<img src="images/partner-img-08@1x.png"
 								srcset="images/partner-img-08@3x.png 360w, images/partner-img-08@2x.png 240w, images/partner-img-08@1x.png 120w"
 								alt="" type="image/png" sizes="120px" />
 							<h2>Harpreet Grover</h2>
@@ -110,7 +124,7 @@
 					</li>
 					<li>
 						<a href="#partnerbio-09" rel="modal:open">
-							<img loading="lazy" src="images/partner-img-09@1x.png"
+							<img src="images/partner-img-09@1x.png"
 								srcset="images/partner-img-09@3x.png 360w, images/partner-img-09@2x.png 240w, images/partner-img-09@1x.png 120w"
 								alt="" type="image/png" sizes="120px" />
 							<h2>Pravin Jadav</h2>
@@ -119,7 +133,7 @@
 					</li>
 					<li>
 						<a href="#partnerbio-10" rel="modal:open">
-							<img loading="lazy" src="images/partner-img-10@1x.png"
+							<img src="images/partner-img-10@1x.png"
 								srcset="images/partner-img-10@3x.png 360w, images/partner-img-10@2x.png 240w, images/partner-img-10@1x.png 120w"
 								alt="" type="image/png" sizes="120px" />
 							<h2>Pawan Gupta</h2>
@@ -128,7 +142,7 @@
 					</li>
 					<li>
 						<a href="#partnerbio-11" rel="modal:open">
-							<img loading="lazy" src="images/partner-img-11@1x.png"
+							<img src="images/partner-img-11@1x.png"
 								srcset="images/partner-img-11@3x.png 360w, images/partner-img-11@2x.png 240w, images/partner-img-11@1x.png 120w"
 								alt="" type="image/png" sizes="120px" />
 							<h2>Deepak Diwakar</h2>
@@ -137,7 +151,7 @@
 					</li>
 					<li>
 						<a href="#partnerbio-12" rel="modal:open">
-							<img loading="lazy" src="images/partner-img-12@1x.png"
+							<img src="images/partner-img-12@1x.png"
 								srcset="images/partner-img-12@3x.png 360w, images/partner-img-12@2x.png 240w, images/partner-img-12@1x.png 120w"
 								alt="" type="image/png" sizes="120px" />
 							<h2>Gireesh Subramanium</h2>
@@ -146,7 +160,7 @@
 					</li>
 					<li>
 						<a href="#partnerbio-15" rel="modal:open">
-							<img loading="lazy" src="images/partner-img-15@1x.png"
+							<img src="images/partner-img-15@1x.png"
 								srcset="images/partner-img-15@3x.png 360w, images/partner-img-15@2x.png 240w, images/partner-img-15@1x.png 120w"
 								alt="Varun Sadana" type="image/png" sizes="120px" />
 							<h2>Varun Sadana</h2>
@@ -157,24 +171,17 @@
 				<!-- </div> -->
 			</div>
 
-			<footer class="site-footer">
-					<a class="footer-brand" href="/" aria-label="All In Capital home"><img src="/images/logo.svg" alt="" width="101" height="51"></a>
-					<nav aria-label="Footer"><a href="/portfolio">Portfolio</a><a href="/#team">Team</a><a href="/thesis">Thesis</a><a href="/apply_now">Apply</a><a href="/apply_now#faqs">FAQs</a><a href="https://allstars.allincapital.vc">AllStars</a><a href="https://founders.allincapital.vc/jobs" target="_blank" rel="noopener noreferrer">Jobs ↗</a><a href="https://allindiacapital.substack.com/" target="_blank" rel="noopener noreferrer">Blog ↗</a></nav>
-					<ul class="social-icons">
-						<li><a href="https://instagram.com/allin_capital?igshid=YmMyMTA2M2Y=" target="_blank" aria-label="All In Capital on Instagram"><img src="images/icon-instagram.svg" alt="" /></a></li>
-						<li><a href="https://twitter.com/All_IN_Capital" target="_blank" aria-label="All In Capital on X (Twitter)"><img src="images/icon-twitter.svg" alt="" /></a></li>
-						<li><a href="https://www.linkedin.com/company/all-india-capital/" target="_blank" aria-label="All In Capital on LinkedIn"><img src="images/icon-linkedin.svg" alt="" /></a></li>
-					</ul>
+			<footer class="container">
 				<p>&copy; Copyright 2022, Allin Capital LLC</p>
 			</footer>
 		</section>
 	</main>
 
 	<div class="overlay">
-		<dialog id="partnerbio-01">
+		<div id="partnerbio-01">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img loading="lazy" src="images/partner-img-01@1x.png"
+					<img src="images/partner-img-01@1x.png"
 						srcset="images/partner-img-01@3x.png 360w, images/partner-img-01@2x.png 240w, images/partner-img-01@1x.png 120w"
 						alt="Farid Ahsan" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Farid Ahsan</h3>
@@ -187,12 +194,12 @@
 				</div>
 				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
 			</div>
-		</dialog>
+		</div>
 
-		<dialog id="partnerbio-02">
+		<div id="partnerbio-02">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img loading="lazy" src="images/partner-img-02@1x.png"
+					<img src="images/partner-img-02@1x.png"
 						srcset="images/partner-img-02@3x.png 360w, images/partner-img-02@2x.png 240w, images/partner-img-02@1x.png 120w"
 						alt="Vidit Aatrey" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Vidit Aatrey</h3>
@@ -205,12 +212,12 @@
 				</div>
 				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
 			</div>
-		</dialog>
+		</div>
 
-		<dialog id="partnerbio-03">
+		<div id="partnerbio-03">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img loading="lazy" src="images/partner-img-03@1x.png"
+					<img src="images/partner-img-03@1x.png"
 						srcset="images/partner-img-03@3x.png 360w, images/partner-img-03@2x.png 240w, images/partner-img-03@1x.png 120w"
 						alt="Aprameya Radhakrishna" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Aprameya Radhakrishna</h3>
@@ -223,12 +230,12 @@
 				</div>
 				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
 			</div>
-		</dialog>
+		</div>
 
-		<dialog id="partnerbio-04">
+		<div id="partnerbio-04">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img loading="lazy" src="images/partner-img-04@1x.png"
+					<img src="images/partner-img-04@1x.png"
 						srcset="images/partner-img-04@3x.png 360w, images/partner-img-04@2x.png 240w, images/partner-img-04@1x.png 120w"
 						alt="Srikrishnan Ganesan" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Srikrishnan Ganesan</h3>
@@ -241,12 +248,12 @@
 				</div>
 				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
 			</div>
-		</dialog>
+		</div>
 
-		<dialog id="partnerbio-05">
+		<div id="partnerbio-05">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img loading="lazy" src="images/partner-img-05@1x.png"
+					<img src="images/partner-img-05@1x.png"
 						srcset="images/partner-img-05@3x.png 360w, images/partner-img-05@2x.png 240w, images/partner-img-05@1x.png 120w"
 						alt="Farooq Adam" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Farooq Adam</h3>
@@ -259,12 +266,12 @@
 				</div>
 				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
 			</div>
-		</dialog>
+		</div>
 
-		<dialog id="partnerbio-06">
+		<div id="partnerbio-06">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img loading="lazy" src="images/partner-img-06@1x.png"
+					<img src="images/partner-img-06@1x.png"
 						srcset="images/partner-img-06@3x.png 360w, images/partner-img-06@2x.png 240w, images/partner-img-06@1x.png 120w"
 						alt="Shubh Malhotra" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Shubh Malhotra</h3>
@@ -277,12 +284,12 @@
 				</div>
 				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
 			</div>
-		</dialog>
+		</div>
 
-		<dialog id="partnerbio-07">
+		<div id="partnerbio-07">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img loading="lazy" src="images/partner-img-07@1x.png"
+					<img src="images/partner-img-07@1x.png"
 						srcset="images/partner-img-07@3x.png 360w, images/partner-img-07@2x.png 240w, images/partner-img-07@1x.png 120w"
 						alt="Harsh Shah" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Harsh Shah</h3>
@@ -295,12 +302,12 @@
 				</div>
 				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
 			</div>
-		</dialog>
+		</div>
 
-		<dialog id="partnerbio-08">
+		<div id="partnerbio-08">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img loading="lazy" src="images/partner-img-08@1x.png"
+					<img src="images/partner-img-08@1x.png"
 						srcset="images/partner-img-08@3x.png 360w, images/partner-img-08@2x.png 240w, images/partner-img-08@1x.png 120w"
 						alt="Harpreet Grover" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Harpreet Grover</h3>
@@ -313,12 +320,12 @@
 				</div>
 				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
 			</div>
-		</dialog>
+		</div>
 
-		<dialog id="partnerbio-09">
+		<div id="partnerbio-09">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img loading="lazy" src="images/partner-img-09@1x.png"
+					<img src="images/partner-img-09@1x.png"
 						srcset="images/partner-img-09@3x.png 360w, images/partner-img-09@2x.png 240w, images/partner-img-09@1x.png 120w"
 						alt="Pravin Jadav" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Pravin Jadav</h3>
@@ -331,12 +338,12 @@
 				</div>
 				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
 			</div>
-		</dialog>
+		</div>
 
-		<dialog id="partnerbio-10">
+		<div id="partnerbio-10">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img loading="lazy" src="images/partner-img-10@1x.png"
+					<img src="images/partner-img-10@1x.png"
 						srcset="images/partner-img-10@3x.png 360w, images/partner-img-10@2x.png 240w, images/partner-img-10@1x.png 120w"
 						alt="Pawan Gupta" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Pawan Gupta</h3>
@@ -349,12 +356,12 @@
 				</div>
 				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
 			</div>
-		</dialog>
+		</div>
 
-		<dialog id="partnerbio-11">
+		<div id="partnerbio-11">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img loading="lazy" src="images/partner-img-11@1x.png"
+					<img src="images/partner-img-11@1x.png"
 						srcset="images/partner-img-11@3x.png 360w, images/partner-img-11@2x.png 240w, images/partner-img-11@1x.png 120w"
 						alt="Deepak Diwakar" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Deepak Diwakar</h3>
@@ -367,12 +374,12 @@
 				</div>
 				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
 			</div>
-		</dialog>
+		</div>
 
-		<dialog id="partnerbio-12">
+		<div id="partnerbio-12">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img loading="lazy" src="images/partner-img-12@1x.png"
+					<img src="images/partner-img-12@1x.png"
 						srcset="images/partner-img-12@3x.png 360w, images/partner-img-12@2x.png 240w, images/partner-img-12@1x.png 120w"
 						alt="Gireesh Subramanium" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Gireesh Subramanium</h3>
@@ -385,12 +392,12 @@
 				</div>
 				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
 			</div>
-		</dialog>
+		</div>
 
-		<dialog id="partnerbio-13">
+		<div id="partnerbio-13">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img loading="lazy" src="images/partner-img-13@1x.png"
+					<img src="images/partner-img-13@1x.png"
 						srcset="images/partner-img-13@3x.png 360w, images/partner-img-13@2x.png 240w, images/partner-img-13@1x.png 120w"
 						alt="Pushkar Singh" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Pushkar Singh</h3>
@@ -403,12 +410,12 @@
 				</div>
 				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
 			</div>
-		</dialog>
+		</div>
 
-		<dialog id="partnerbio-14">
+		<div id="partnerbio-14">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img loading="lazy" src="images/partner-img-14@1x.png"
+					<img src="images/partner-img-14@1x.png"
 						srcset="images/partner-img-14@3x.png 360w, images/partner-img-14@2x.png 240w, images/partner-img-14@1x.png 120w"
 						alt="Sudarshan Ravi" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Sudarshan Ravi</h3>
@@ -421,12 +428,12 @@
 				</div>
 				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
 			</div>
-		</dialog>
+		</div>
 
-		<dialog id="partnerbio-15">
+		<div id="partnerbio-15">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img loading="lazy" src="images/partner-img-15@1x.png"
+					<img src="images/partner-img-15@1x.png"
 						srcset="images/partner-img-15@3x.png 360w, images/partner-img-15@2x.png 240w, images/partner-img-15@1x.png 120w"
 						alt="Varun Sadana" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Varun Sadana</h3>
@@ -439,24 +446,17 @@
 				</div>
 				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
 			</div>
-		</dialog>
+		</div>
 
 	</div>
 
-
-
-
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-modal/0.9.1/jquery.modal.min.js"></script>
+	<script src="js/owl.carousel.min.js"></script>
+	<script src="js/lottie.min.js"></script>
+	<script src="js/common.js"></script>
+	<script src="js/home.js"></script>
 	<script src="js/accessibility.js"></script>
-	<!-- EnableUser accessibility widget -->
-	<script>
-		window.ENABLESTACK_CONFIG = {
-			colors: { primary: '#C62F2B' },
-			widgetPosition: { side: 'right', right: '10px', bottom: 'var(--launcher-bottom, 10px)' },
-			widgetWidth: 'min(340px, calc(100vw - 20px))',
-			button: { size: '40px', iconSize: '26px' }
-		};
-	</script>
-	<script src="js/enablestack-widget.js"></script>
 </body>
 
 </html>

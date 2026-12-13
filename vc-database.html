@@ -14,7 +14,7 @@
     <link rel="manifest" href="site.webmanifest">
     <link rel="mask-icon" href="safari-pinned-tab.svg" color="#ff534f">
     <meta name="msapplication-TileColor" content="#da532c">
-    <meta name="theme-color" content="#f5f4ef">
+    <meta name="theme-color" content="#ffffff">
     <!-- CSS -->
     <link rel="stylesheet" href="css/owl.carousel.min.css">
     <link rel="stylesheet" href="css/owl.theme.default.min.css">
@@ -28,13 +28,9 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="css/accessibility.css" />
     <title> Investor Network | All In Capital </title>
-	<link rel="preload" href="/fonts/dm-sans/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-	<link rel="stylesheet" href="/css/edition.css">
-	<script defer src="/js/edition.js"></script>
-	<link rel="stylesheet" href="/css/directory.css">
 </head>
 
-<body class="directory fnf-body" id="fnf-body">
+<body class="fnf-body" id="fnf-body">
 	<a class="skip-link" href="#main-content">Skip to main content</a>
     <div class="page-main-wrapper">
         <div class="fnf-loading fnf-view active " id="fnf-loading-view">
@@ -46,18 +42,57 @@
 
         <div class="fnf-logged-in" id="fnf-logged-in-view">
             <div class="wrapper">
-                <header class="site-header" id="navbar">
-		<a href="/" class="site-brand" aria-label="All In Capital home"><img src="/images/logo.svg" alt="" width="101" height="51"></a>
-		<nav aria-label="Main" class="site-links">
-			<a href="/portfolio">Portfolio</a>
-			<a href="/#approach">Approach</a>
-			<a href="/#team">Team</a>
-			<a href="/thesis">Thesis</a>
-			<a href="https://allindiacapital.substack.com/" target="_blank" rel="noopener noreferrer">Blog <span aria-hidden="true">↗</span></a>
-		</nav>
-		<button id="logout-button" class="site-action" type="button">Logout</button>
-		<button class="directory-trigger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span></button>
-	</header>
+                <header class="fnf-page-header page-header " id="navbar">
+                    <div class="container">
+                        <button type="button" class="btn btn-secondary main-menu" aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+                            <div class="marquee__inner" aria-hidden="true">
+                                <span>Menu</span>
+                                <span>Menu</span>
+                                <span>Menu</span>
+                                <span>Menu</span>
+                            </div>
+                        </button>
+                        <button type="button" class="btn btn-secondary close-menu" aria-controls="menu" aria-expanded="true" aria-label="Close menu">
+                            <div class="marquee__inner" aria-hidden="true">
+                                <span>Close</span>
+                                <span>Close</span>
+                                <span>Close</span>
+                                <span>Close</span>
+                            </div>
+                        </button>
+                        <a href="/" class="allin-header-logo header-logo" aria-label="All In Capital, home">
+                            <img src="images/logo.gif" alt="All In" class="logo allin-logo" />
+                        </a>
+                        <button class="btn btn-primary apply fnf-apply" id="logout-button" aria-label="Logout">
+                            <div class="marquee__inner" aria-hidden="true">
+                                <span>Logout</span>
+                                <span>Logout</span>
+                                <span>Logout</span>
+                                <span>Logout</span>
+                            </div>
+                        </button>
+                    </div>
+                    <div id="menu" role="navigation" aria-label="Main">
+                        <div class="menu" style="padding-top: 120px;">
+                            <ul class="main-links">
+                                <li><a href="portfolio">Portfolio</a></li>
+                                <li><a href="https://allindiacapital.substack.com/" target="_blank">Blog</a></li>
+                                <li><a href="apply_now#faqs">FAQs</a></li>
+                                <!--<li><a href="allstars">AllStars</a></li>-->
+                                <li><a href="https://allstars.allincapital.vc">AllStars</a></li>
+                                <li><a href="https://founders.allincapital.vc/jobs" target="_blank" rel="noopener noreferrer">Jobs</a></li>
+                            </ul>
+                            <ul class="social-icons">
+                                <li><a href="https://instagram.com/allin_capital?igshid=YmMyMTA2M2Y="
+                                        target="_blank" aria-label="All In Capital on Instagram"><img src="images/icon-instagram.svg" alt="" /></a></li>
+                                <li><a href="https://twitter.com/All_IN_Capital" target="_blank" aria-label="All In Capital on X (Twitter)"><img
+                                            src="images/icon-twitter.svg" alt="" /></a></li>
+                                <li><a href="https://www.linkedin.com/company/all-india-capital/" target="_blank" aria-label="All In Capital on LinkedIn"><img
+                                            src="images/icon-linkedin.svg" alt="" /></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </header>
             </div>
             <div class="content">
                 <div class="fnf__hero">
@@ -257,7 +292,7 @@
                     <div class="apply-here container image-up">
                         <img src="images/allin-apply-here.svg" alt="">
                         <h2>Let’s go all in together.</h2>
-                        <!-- <a href="apply_now" class="strike">Apply here<span id="fp-06" class="lottie-imgs" aria-hidden="true"></span> -->
+                        <!-- <a href="apply_now" class="strike">Apply here<div id="fp-06" class="lottie-imgs"> </div> -->
                     </div>
 
                     <div class="container">
@@ -293,16 +328,6 @@
     <!-- <script src="js/fnf/double_slider.js"></script> -->
     <script src="js/build/fnf.js?v=10" type="module"></script>
 	<script src="js/accessibility.js"></script>
-	<!-- EnableUser accessibility widget -->
-	<script>
-		window.ENABLESTACK_CONFIG = {
-			colors: { primary: '#C62F2B' },
-			widgetPosition: { side: 'right', right: '10px', bottom: 'var(--launcher-bottom, 10px)' },
-			widgetWidth: 'min(340px, calc(100vw - 20px))',
-			button: { size: '40px', iconSize: '26px' }
-		};
-	</script>
-	<script src="js/enablestack-widget.js"></script>
 </body>
 
 </html>

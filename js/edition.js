@@ -2,6 +2,13 @@
   'use strict';
 
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const root = /^\/staging(?:\/|$)/.test(location.pathname) ? '/staging' : '';
+  const site = (path) => {
+    if (!root) return path;
+    if (path === '/') return root;
+    if (path.startsWith('/#')) return root + path.slice(1);
+    return root + path;
+  };
   const header = document.querySelector('.site-header');
   const trigger = header.querySelector('.directory-trigger');
   const directory = document.createElement('dialog');
@@ -9,25 +16,25 @@
   directory.setAttribute('aria-label', 'Site directory');
   directory.innerHTML = `
     <div class="directory-top">
-      <a href="/" class="site-brand" aria-label="All In Capital home"><img src="/images/logo.svg" alt="" width="101" height="51"></a>
+      <a href="${site('/')}" class="site-brand" aria-label="All In Capital home"><img src="/images/logo.svg" alt="" width="101" height="51"></a>
       <button type="button" aria-label="Close menu" autofocus></button>
     </div>
     <nav aria-label="Site directory">
       <div>
-        <a href="/portfolio">Portfolio</a>
-        <a href="/#approach">Approach</a>
-        <a href="/#team">Team</a>
-        <a href="/#stories">Founder stories</a>
-        <a href="/thesis">Thesis</a>
-        <a href="/apply_now">Apply ↗</a>
+        <a href="${site('/portfolio')}">Portfolio</a>
+        <a href="${site('/#approach')}">Approach</a>
+        <a href="${site('/#team')}">Team</a>
+        <a href="${site('/#stories')}">Founder stories</a>
+        <a href="${site('/thesis')}">Thesis</a>
+        <a href="${site('/apply_now')}">Apply <span class="ext" aria-hidden="true"></span></a>
       </div>
       <div>
-        <a href="https://allindiacapital.substack.com/" target="_blank" rel="noopener noreferrer">Blog ↗</a>
-        <a href="/apply_now#faqs">FAQs</a>
-        <a href="/our_network">Partner network</a>
-        <a href="/founder-resources">Founder resources</a>
-        <a href="https://allstars.allincapital.vc">AllStars ↗</a>
-        <a href="https://founders.allincapital.vc/jobs" target="_blank" rel="noopener noreferrer">Jobs ↗</a>
+        <a href="https://allindiacapital.substack.com/" target="_blank" rel="noopener noreferrer">Blog <span class="ext" aria-hidden="true"></span></a>
+        <a href="${site('/apply_now#faqs')}">FAQs</a>
+        <a href="${site('/our_network')}">Partner network</a>
+        <a href="${site('/founder-resources')}">Founder resources</a>
+        <a href="https://allstars.allincapital.vc">AllStars <span class="ext" aria-hidden="true"></span></a>
+        <a href="https://founders.allincapital.vc/jobs" target="_blank" rel="noopener noreferrer">Jobs <span class="ext" aria-hidden="true"></span></a>
       </div>
     </nav>`;
   document.body.append(directory);
@@ -59,7 +66,7 @@
     time.textContent = `${Math.max(1, Math.ceil(wordCount / 220))} min read`;
     if (category.textContent.trim() !== 'Thesis') {
       const index = document.createElement('a');
-      index.href = '/portfolio#stories';
+      index.href = site('/portfolio#stories');
       index.textContent = category.textContent;
       category.replaceChildren(index);
     }
@@ -158,8 +165,8 @@
   document.querySelectorAll('.story-track, .stories-cards').forEach(track => {
     const controls = document.createElement('div');
     controls.className = 'rail';
-    controls.innerHTML = `<button aria-label="Previous story">←</button>
-      <button aria-label="Next story">→</button>
+    controls.innerHTML = `<button aria-label="Previous story"><span class="back"></span></button>
+      <button aria-label="Next story"><span class="fwd"></span></button>
       <button data-play><span></span></button>`;
     track.before(controls);
     const [prev, next, play] = controls.children;

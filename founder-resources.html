@@ -14,31 +14,41 @@
 	<link rel="manifest" href="site.webmanifest">
 	<link rel="mask-icon" href="safari-pinned-tab.svg" color="#ff534f">
 	<meta name="msapplication-TileColor" content="#da532c">
-	<meta name="theme-color" content="#f5f4ef">
+	<meta name="theme-color" content="#ffffff">
 
 	<!-- CSS -->
-
+	<link rel="stylesheet" href="css/style.css" />
 	<link rel="stylesheet" href="css/accessibility.css" />
 
 	<title>All In Capital | Founder Resources</title>
-	<link rel="preload" href="/fonts/dm-sans/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-	<link rel="stylesheet" href="/css/edition.css">
-	<script defer src="/js/edition.js"></script>
 </head>
 
-<body class="edition founder-resources">
+<body class="portfolio-page">
 	<a class="skip-link" href="#main-content">Skip to main content</a>
-	<header class="site-header" id="navbar">
-		<a href="/" class="site-brand" aria-label="All In Capital home"><img src="/images/logo.svg" alt="" width="101" height="51"></a>
-		<nav aria-label="Main" class="site-links">
-			<a href="/portfolio">Portfolio</a>
-			<a href="/#approach">Approach</a>
-			<a href="/#team">Team</a>
-			<a href="/thesis">Thesis</a>
-			<a href="https://allindiacapital.substack.com/" target="_blank" rel="noopener noreferrer">Blog <span aria-hidden="true">↗</span></a>
-		</nav>
-		<a class="site-action" href="/apply_now">Apply <span aria-hidden="true">↗</span></a>
-		<button class="directory-trigger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span></button>
+	<header class="page-header">
+		<div class="container centered">
+			<a href="/" aria-label="All In Capital, home"><img src="images/logo.svg" alt="" /></a>
+		</div>
+		<div id="menu" role="navigation" aria-label="Main">
+			<div class="menu">
+				<ul class="main-links">
+					<li><a href="portfolio">Portfolio</a></li>
+					<li><a href="https://allindiacapital.substack.com/" target="_blank">Blog</a></li>
+					<li><a href="apply_now#faqs">FAQs</a></li>
+					<!--<li><a href="allstars">AllStars</a></li>-->
+					<li><a href="https://allstars.allincapital.vc">AllStars</a></li>
+					<li><a href="https://founders.allincapital.vc/jobs" target="_blank" rel="noopener noreferrer">Jobs</a></li>
+				</ul>
+				<ul class="social-icons">
+					<li><a href="https://instagram.com/allin_capital?igshid=YmMyMTA2M2Y=" target="_blank" aria-label="All In Capital on Instagram"><img
+								src="images/icon-instagram.svg" alt="" /></a></li>
+					<li><a href="https://twitter.com/All_IN_Capital" target="_blank" aria-label="All In Capital on X (Twitter)"><img src="images/icon-twitter.svg"
+								alt="" /></a></li>
+					<li><a href="https://www.linkedin.com/company/all-india-capital/" target="_blank" aria-label="All In Capital on LinkedIn"><img
+								src="images/icon-linkedin.svg" alt="" /></a></li>
+				</ul>
+			</div>
+		</div>
 	</header>
 
 	<main id="main-content" tabindex="-1">
@@ -53,7 +63,7 @@
 							startup. Even as less as $ 5,000. We will then most likely invest with them.</p>
 					</div>
 					<span class="read-more btn-primary btn">
-						<div class="marquee__inner">
+						<div class="marquee__inner" aria-hidden="true">
 							<span>Open <i><img src="images/side-up-arrow.svg" alt=""></i></span>
 							<span>Open <i><img src="images/side-up-arrow.svg" alt=""></i></span>
 							<span>Open <i><img src="images/side-up-arrow.svg" alt=""></i></span>
@@ -69,7 +79,7 @@
 							them and ask them to introduce you to us.</p>
 					</div>
 					<span class="coming-soon read-more btn-primary btn">
-						<div class="marquee__inner">
+						<div class="marquee__inner" aria-hidden="true">
 							<span>Coming Soon</span>
 							<span>Coming Soon</span>
 							<span>Coming Soon</span>
@@ -85,7 +95,7 @@
 							and every founder a fair shot. Each and every form is meticulously checked.</p>
 					</div>
 					<span class="coming-soon read-more btn-primary btn">
-						<div class="marquee__inner">
+						<div class="marquee__inner" aria-hidden="true">
 							<span>Coming Soon</span>
 							<span>Coming Soon</span>
 							<span>Coming Soon</span>
@@ -149,21 +159,14 @@
 				</div>
 			</section>
 
-			<footer class="site-footer">
-					<a class="footer-brand" href="/" aria-label="All In Capital home"><img src="/images/logo.svg" alt="" width="101" height="51"></a>
-					<nav aria-label="Footer"><a href="/portfolio">Portfolio</a><a href="/#team">Team</a><a href="/thesis">Thesis</a><a href="/apply_now">Apply</a><a href="/apply_now#faqs">FAQs</a><a href="https://allstars.allincapital.vc">AllStars</a><a href="https://founders.allincapital.vc/jobs" target="_blank" rel="noopener noreferrer">Jobs ↗</a><a href="https://allindiacapital.substack.com/" target="_blank" rel="noopener noreferrer">Blog ↗</a></nav>
-					<ul class="social-icons">
-						<li><a href="https://instagram.com/allin_capital?igshid=YmMyMTA2M2Y=" target="_blank" aria-label="All In Capital on Instagram"><img src="images/icon-instagram.svg" alt="" /></a></li>
-						<li><a href="https://twitter.com/All_IN_Capital" target="_blank" aria-label="All In Capital on X (Twitter)"><img src="images/icon-twitter.svg" alt="" /></a></li>
-						<li><a href="https://www.linkedin.com/company/all-india-capital/" target="_blank" aria-label="All In Capital on LinkedIn"><img src="images/icon-linkedin.svg" alt="" /></a></li>
-					</ul>
+			<footer class="container">
 				<p>&copy; Copyright 2022, Allin Capital LLC</p>
 			</footer>
 		</section>
 	</main>
 
 	<div class="overlay">
-		<dialog id="apply-01">
+		<div id="apply-01">
 			<div class="apply-popup">
 				<div class="popup">
 					<h2>Reaching out to our Founder Angel Venture Partners</h2>
@@ -175,7 +178,7 @@
 						Venture Partners listed on the website and if you can convince them to invest even $5K in your
 						startup, we will most likely invest with them. Really!</p>
 					<a href="our_network" class="read-more btn-primary btn width_01" aria-label="See the Network">
-						<div class="marquee__inner">
+						<div class="marquee__inner" aria-hidden="true">
 							<span>See the Network</span>
 							<span>See the Network</span>
 							<span>See the Network</span>
@@ -185,9 +188,9 @@
 				</div>
 				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
 			</div>
-		</dialog>
+		</div>
 
-		<dialog id="apply-02">
+		<div id="apply-02">
 			<div class="apply-popup">
 				<div class="popup">
 					<h2>Reaching out to our Portfolio Founders</h2>
@@ -198,7 +201,7 @@
 						are from our past portfolio. </p>
 					<a href="https://www.notion.so/Portfolio-Companies-400a8bab79f64d87a6eaef8efdf03ae7" target="_blank"
 						class="read-more btn-primary btn width_02" aria-label="See Our Portfolio">
-						<div class="marquee__inner">
+						<div class="marquee__inner" aria-hidden="true">
 							<span>See Our Portfolio</span>
 							<span>See Our Portfolio</span>
 							<span>See Our Portfolio</span>
@@ -208,15 +211,15 @@
 				</div>
 				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
 			</div>
-		</dialog>
+		</div>
 
-		<dialog id="apply-03">
+		<div id="apply-03">
 			<div class="apply-popup">
 				<div class="popup">
 					<h2>Applying via our Application Form</h2>
 					<div class="mrgn">
 						<a href="https://superdm.com/kushal" target="_blank" rel="noopener noreferrer" class="read-more btn-primary btn width_03" aria-label="Go to application form">
-							<div class="marquee__inner">
+							<div class="marquee__inner" aria-hidden="true">
 								<span>Go to application form</span>
 								<span>Go to application form</span>
 								<span>Go to application form</span>
@@ -244,22 +247,15 @@
 				</div>
 				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
 			</div>
-		</dialog>
+		</div>
 	</div>
 
-
-
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-modal/0.9.1/jquery.modal.min.js"></script>
+	<script src="js/owl.carousel.min.js"></script>
+	<script src="js/lottie.min.js"></script>
+	<script src="js/common.js"></script>
 	<script src="js/accessibility.js"></script>
-	<!-- EnableUser accessibility widget -->
-	<script>
-		window.ENABLESTACK_CONFIG = {
-			colors: { primary: '#C62F2B' },
-			widgetPosition: { side: 'right', right: '10px', bottom: 'var(--launcher-bottom, 10px)' },
-			widgetWidth: 'min(340px, calc(100vw - 20px))',
-			button: { size: '40px', iconSize: '26px' }
-		};
-	</script>
-	<script src="js/enablestack-widget.js"></script>
 </body>
 
 </html>
