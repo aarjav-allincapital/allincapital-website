@@ -1,0 +1,107 @@
+/* Keep the directory clients' view states, filter drawer and modal positioning. */
+.directory {
+  --primary-font-family: var(--display);
+  font-family: var(--display);
+  background: var(--paper);
+}
+.directory .wrapper { position: sticky; top: 0; z-index: 9; overflow: visible; }
+.directory #navbar {
+  position: relative !important;
+  box-sizing: border-box;
+  width: 100%;
+  display: flex;
+  background: var(--paper);
+}
+.directory .wrapper + .content { padding-top: 0; }
+.directory .site-header a { color: var(--ink); }
+.directory #navbar button { width: auto; margin-block: 0; text-transform: none; flex: none; }
+.directory #navbar .directory-trigger { width: 46px; }
+.directory #navbar .site-action { font-family: var(--display); font-weight: 510; }
+.directory .content #toggle-filters-button { background: var(--ink); color: white; border-radius: 0; }
+.directory .content :is(.fnf__hero,.allstars__hero) {
+  background: var(--ink);
+  box-sizing: border-box;
+  padding: clamp(48px,6vw,112px) var(--gutter);
+  align-items: start;
+  overflow: hidden;
+}
+.directory .content :is(.fnf__hero,.allstars__hero) .container {
+  width: 100%;
+  margin: 0;
+  height: auto;
+  padding: 0;
+  align-items: start;
+}
+.directory .content .banner-content { position: static; width: auto; }
+.directory .content :is(.fnf__hero,.allstars__hero) h1,
+.directory .allstars__hero__content__copy h1 .main-text {
+  width: auto;
+  height: auto;
+  text-align: left;
+  font: 465 clamp(46px,7vw,122px)/1.02 var(--display);
+  letter-spacing: -.046em;
+  color: var(--paper);
+}
+.directory .fnf__hero h1::after { content: "."; color: var(--signal); }
+.directory .allstars__hero__content__copy h1 .sub-text {
+  display: block;
+  font: 400 clamp(18px,1.65vw,26px)/1.4 var(--display);
+  letter-spacing: -.02em;
+  margin-top: 1em;
+  max-width: 39ch;
+}
+.directory .allstars__hero__content__logo { animation: none; }
+.directory .allstars__hero__content__logo img { width: clamp(125px,13vw,230px); }
+.directory .allstars__hero .background-image { inset: 0 -30% 0 auto; width: 85%; height: 100%; opacity: .47; }
+.directory .allstars__hero__content { position: relative; gap: 26px; }
+.directory .content .main-content {
+  padding: 1.5rem calc(var(--gutter) - 16px) 4rem;
+  box-sizing: border-box;
+  background: var(--paper);
+}
+.directory #main-content { position: relative; top: auto; }
+.directory #navbar .site-brand { flex-shrink: 0; }
+.directory #navbar .site-brand img { display: block; }
+.directory .content :is(.fnf-filters,.allstars-filters) { border-right: 1px solid var(--line); }
+.directory .content :is(.fnf-vcs-list,.allstars-angels-list) { min-width: 0; }
+.directory .search-bar.sticky { top: var(--nav); box-shadow: none; }
+.directory .content :is(.search-bar,.blur-bg,.search-input) { border-radius: 0; background: white; }
+.directory .content .search-input { font: 400 16px/1.2 var(--display); border: 1px solid var(--line); }
+.directory .content .search-input::placeholder { color: var(--muted); }
+.directory .content .search-input:focus { border-color: var(--ink); }
+.directory .content :is(.form-label,.search-result-info,.filters-title,.angel-subinfo-header,.vc-subinfo-header) {
+  font-family: var(--display);
+  color: var(--muted);
+  letter-spacing: .035em;
+}
+.directory .content :is(.angel-card,.vc-card-1) {
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: white;
+  box-shadow: none;
+  transition: border-color .35s;
+}
+.directory .content :is(.angel-card,.vc-card-1):hover { border-color: var(--ink); }
+.directory .content :is(.angel-pictures,.vc-pictures) img { border-radius: 0; }
+.directory .content :is(.angel-name,.vc-name) { font: 535 24px/1.12 var(--display); letter-spacing: -.035em; }
+.directory .content :is(.allstars-view-details-button,.fnf-view-details-button) p {
+  background: var(--ink); color: white; border-radius: 0;
+}
+.directory .content footer { background: var(--ink); padding: var(--space) var(--gutter); border-radius: 0; }
+.directory .content footer :is(.apply-here,.container,.allstars-footer-items) {
+  width: auto; margin: 0; text-align: left; padding: 0; background: none; border-radius: 0;
+}
+.directory .content footer :is(h2,.allstars-footer-main-copy) {
+  color: var(--paper); font: 470 clamp(32px,5vw,90px)/1.1 var(--display); letter-spacing: -.045em;
+}
+@media (max-width: 768px) {
+  .directory .content .fnf-footer { flex-direction: column; align-items: start; gap: 48px; }
+  .directory .content .main-content { padding: 0 0 60px; }
+  .directory .content :is(.fnf-vcs-list,.allstars-angels-list) { width: 100%; box-sizing: border-box; }
+  .directory .search-result-info__mobile { top: var(--nav); }
+  .directory .search-bar.sticky { top: calc(var(--nav) + 68px); }
+  .directory .filters-container-abs.show-mobile { border-radius: 0; border-top: 3px solid var(--signal); }
+  .directory .content :is(.vcs-search-result-cards,.angels-search-result-cards).grid {
+    grid-template-columns: 1fr;
+  }
+}

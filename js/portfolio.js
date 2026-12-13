@@ -57,7 +57,7 @@ const parseCSV = (csvText) => {
       website: obj.website || '',
       sectors: obj.sectors || '',
       category: obj.category || '', // Add category field
-      logo: obj.logos ? `/company_portfolio/${obj.logos}` : '/company_portfolio/default.jpg'
+      logo: obj.logos ? `/company_portfolio/${obj.logos}` : ''
     };
 
     data.push(portfolioItem);
@@ -151,20 +151,18 @@ const createPortfolioCard = (item) => {
   portfolio_card_logo.classList.add('portfolio-card--logo');
   portfolio_card_logo.setAttribute('aria-hidden', 'true'); // decorative
 
-  const portfolio_card_logo_img = document.createElement('img');
-  portfolio_card_logo_img.src = item.logo;
-  portfolio_card_logo_img.alt = '';
-
-  // WCAG and Performance attributes
-  portfolio_card_logo_img.loading = 'lazy'; // Lazy loading
-  portfolio_card_logo_img.decoding = 'async'; // Async decoding
-
-  // Add error handling for missing images
-  portfolio_card_logo_img.onerror = function () {
-    this.src = '/company_portfolio/default.png';
-  };
-
-  portfolio_card_logo.appendChild(portfolio_card_logo_img);
+  const fallback = () => { portfolio_card_logo.textContent = item.name.slice(0, 1); };
+  if (item.logo) {
+    const img = new Image();
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    img.alt = '';
+    img.onerror = fallback;
+    img.src = item.logo;
+    portfolio_card_logo.appendChild(img);
+  } else {
+    fallback();
+  }
 
   const portfolio_card_content = document.createElement('div');
   portfolio_card_content.classList.add('portfolio-card--content');
@@ -211,7 +209,9 @@ const createCategoryCardsContainer = () => {
 const populateModal = (company) => {
   const modalElements = DOM.dynamic_modal;
   modalElements.name.textContent = company.name;
-  modalElements.logo.src = company.logo;
+  modalElements.logo.hidden = !company.logo;
+  modalElements.logo.onerror = () => { modalElements.logo.hidden = true; };
+  if (company.logo) modalElements.logo.src = company.logo;
   modalElements.website.href = company.website;
   modalElements.notes.textContent = company.notes;
   modalElements.sectors.textContent = company.sectors;
@@ -220,7 +220,37 @@ const populateModal = (company) => {
 // Show modal
 const showModal = () => {
   const modal = DOM.dynamic_modal.parent;
-  $(modal).modal('show');
+  modal.showModal();
+  modal.scrollTop = 0;
+}
+
+function setupFilters() {
+  const search = document.getElementById('company-search');
+  const fund = document.getElementById('fund-filter');
+  const count = document.getElementById('company-count');
+  const groups = DOM.portfolio_list.querySelectorAll('.portfolio-category-section');
+  fund.options.length = 1;
+  groups.forEach(group => fund.add(new Option(group.textContent, group.textContent)));
+
+  const filter = () => {
+    const query = search.value.trim().toLowerCase();
+    let total = 0;
+    groups.forEach(group => {
+      const matches = !fund.value || group.textContent === fund.value;
+      const grid = group.nextElementSibling;
+      let visible = 0;
+      for (const card of grid.children) {
+        card.hidden = !matches || !card.textContent.toLowerCase().includes(query);
+        if (!card.hidden) visible++;
+      }
+      group.hidden = grid.hidden = !visible;
+      total += visible;
+    });
+    count.textContent = total ? `${total} ${total === 1 ? 'company' : 'companies'}` : 'No matching companies';
+  };
+  search.oninput = fund.onchange = filter;
+  search.closest('.portfolio-tools').hidden = false;
+  filter();
 }
 
 // Handle card click event
@@ -289,6 +319,7 @@ const renderPortfolioCompanies = async () => {
       }
     });
 
+    setupFilters();
   } catch (error) {
     //console.error('Error rendering portfolio:', error);
     DOM.portfolio_list.innerHTML = '<p>Error loading portfolio data. Please check console for details.</p>';
