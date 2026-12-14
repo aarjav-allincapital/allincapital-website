@@ -16,20 +16,18 @@
   directory.setAttribute('aria-label', 'Site directory');
   directory.innerHTML = `
     <div class="directory-top">
-      <a href="${site('/')}" class="site-brand" aria-label="All In Capital home"><img src="/images/logo.svg" alt="" width="101" height="51"></a>
+      <a href="${site('/')}" class="site-brand" aria-label="All In Capital home"><img src="/images/logo.gif" alt="" width="101" height="84"></a>
       <button type="button" aria-label="Close menu" autofocus></button>
     </div>
     <nav aria-label="Site directory">
       <div>
         <a href="${site('/portfolio')}">Portfolio</a>
-        <a href="${site('/#approach')}">Approach</a>
+        <a href="${site('/#stories')}">Stories</a>
         <a href="${site('/#team')}">Team</a>
-        <a href="${site('/#stories')}">Founder stories</a>
         <a href="${site('/thesis')}">Thesis</a>
         <a href="${site('/apply_now')}">Apply <span class="ext" aria-hidden="true"></span></a>
       </div>
       <div>
-        <a href="https://allindiacapital.substack.com/" target="_blank" rel="noopener noreferrer">Blog <span class="ext" aria-hidden="true"></span></a>
         <a href="${site('/apply_now#faqs')}">FAQs</a>
         <a href="${site('/our_network')}">Partner network</a>
         <a href="${site('/founder-resources')}">Founder resources</a>

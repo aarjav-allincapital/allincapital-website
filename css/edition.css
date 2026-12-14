@@ -90,9 +90,22 @@ html:has(dialog[open]) { overflow: hidden; }
   letter-spacing: -.022em; transition: box-shadow .3s;
 }
 .site-header.scrolled { box-shadow: 0 1px #12121026; }
-.site-brand { margin-right: auto; }
-.site-brand img, .site-footer .footer-brand img { width: clamp(78px,6.8vw,115px); height: auto; transition: transform .45s var(--ease); }
+.site-brand { margin-right: auto; position: relative; }
+.site-brand img, .site-footer .footer-brand img {
+  width: clamp(78px,6.8vw,115px); height: auto;
+  transition: transform .45s var(--ease);
+}
+.site-header .site-brand img {
+  /* GIF already waves; keep layout stable */
+  display: block;
+  object-fit: contain;
+  aspect-ratio: 500 / 414;
+  width: clamp(72px,6.4vw,108px);
+}
 .site-brand:hover img, .footer-brand:hover img { transform: rotate(-6deg); }
+@media (prefers-reduced-motion: reduce) {
+  .site-header .site-brand img { animation: none; }
+}
 .site-links { display: flex; align-items: center; gap: clamp(22px,2.5vw,48px); }
 .site-links a, .site-footer nav a { position: relative; width: max-content; padding-block: 6px; }
 .site-links a::after, .site-footer nav a::after {
@@ -417,7 +430,7 @@ html:has(dialog[open]) { overflow: hidden; }
 .portfolio-card--category { font-size: .81em; line-height: 1.4; color: var(--muted); overflow-wrap: anywhere; }
 .portfolio-card--notes { display: none; }
 .past-portfolios { padding: 0 0 var(--space); }
-.past-portfolios--list ul { grid-template-columns: repeat(5,minmax(0,1fr)); }
+.past-portfolios--list ul { grid-template-columns: repeat(6,minmax(0,1fr)); }
 .past-portfolios--list li a { height: clamp(100px,9vw,164px); }
 .loader-logo { width: 78px; margin: 58px auto; }
 

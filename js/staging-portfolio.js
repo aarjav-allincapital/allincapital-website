@@ -12,7 +12,7 @@ const DOM = {
 }
 
 // CSV file path - just put your CSV file in the same folder as this HTML file
-const CSV_FILE_PATH = '/company_portfolio/portfolio.csv';
+const CSV_FILE_PATH = '/company_portfolio/staging-portfolio.csv';
 
 // Function to parse CSV text into JSON objects
 const parseCSV = (csvText) => {
