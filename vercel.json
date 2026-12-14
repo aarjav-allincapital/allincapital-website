@@ -18,6 +18,20 @@
       }
     },
     {
+      "src": "/staging",
+      "status": 308,
+      "headers": {
+        "Location": "/"
+      }
+    },
+    {
+      "src": "/staging/(.*)",
+      "status": 308,
+      "headers": {
+        "Location": "/$1"
+      }
+    },
+    {
       "src": "/(.*)",
       "missing": [
         {

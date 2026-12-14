@@ -23,16 +23,18 @@
       <div>
         <a href="${site('/portfolio')}">Portfolio</a>
         <a href="${site('/#stories')}">Stories</a>
-        <a href="${site('/#team')}">Team</a>
         <a href="${site('/thesis')}">Thesis</a>
+        <a href="https://fastnote.allincapital.vc" target="_blank" rel="noopener noreferrer">Fastnote <span class="ext" aria-hidden="true"></span></a>
+        <a href="https://founders.allincapital.vc/jobs" target="_blank" rel="noopener noreferrer">Jobs <span class="ext" aria-hidden="true"></span></a>
+        <a href="https://allstars.allincapital.vc">AllStars <span class="ext" aria-hidden="true"></span></a>
         <a href="${site('/apply_now')}">Apply <span class="ext" aria-hidden="true"></span></a>
       </div>
       <div>
         <a href="${site('/apply_now#faqs')}">FAQs</a>
         <a href="${site('/our_network')}">Partner network</a>
         <a href="${site('/founder-resources')}">Founder resources</a>
-        <a href="https://allstars.allincapital.vc">AllStars <span class="ext" aria-hidden="true"></span></a>
-        <a href="https://founders.allincapital.vc/jobs" target="_blank" rel="noopener noreferrer">Jobs <span class="ext" aria-hidden="true"></span></a>
+        <a href="https://allindiacapital.substack.com/" target="_blank" rel="noopener noreferrer">Blog <span class="ext" aria-hidden="true"></span></a>
+        <a href="${site('/#team')}">Team</a>
       </div>
     </nav>`;
   document.body.append(directory);

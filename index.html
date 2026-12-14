@@ -8,338 +8,215 @@
 	<meta name="description"
 		content="We are a new kind of VC fund that functions as a network of founders and provide more than just funding. We back the next generation of founders going All-In.">
 
-	<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-	<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-	<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-	<link rel="manifest" href="site.webmanifest">
-	<link rel="mask-icon" href="safari-pinned-tab.svg" color="#ff534f">
+	<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+	<link rel="manifest" href="/site.webmanifest">
+	<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#ff534f">
 	<meta name="msapplication-TileColor" content="#da532c">
-	<meta name="theme-color" content="#ffffff">
+	<meta name="theme-color" content="#f5f4ef">
 
 	<!-- CSS -->
-	<link rel="stylesheet" href="css/owl.carousel.min.css">
-	<link rel="stylesheet" href="css/owl.theme.default.min.css">
-
-	<link rel="stylesheet" href="css/style.css" />
-	<link rel="stylesheet" href="css/accessibility.css" />
+	<link rel="stylesheet" href="/css/accessibility.css" />
 
 	<title>All In Capital | Going all in on founders who go all in </title>
+	<link rel="preload" href="/fonts/dm-sans/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="/css/edition.css">
+	<script defer src="/js/edition.js"></script>
 </head>
 
-<body class="home-bg">
+<body class="edition home">
 	<a class="skip-link" href="#main-content">Skip to main content</a>
-	<div class="wrapper">
-		<header class="page-header">
-			<div class="container">
-				<button type="button" class="btn btn-secondary main-menu" aria-controls="menu" aria-expanded="false" aria-label="Open menu">
-					<div class="marquee__inner" aria-hidden="true">
-						<span>Menu</span>
-						<span>Menu</span>
-						<span>Menu</span>
-						<span>Menu</span>
-					</div>
-				</button>
-				<button type="button" class="btn btn-secondary close-menu" aria-controls="menu" aria-expanded="true" aria-label="Close menu">
-					<div class="marquee__inner" aria-hidden="true">
-						<span>Close</span>
-						<span>Close</span>
-						<span>Close</span>
-						<span>Close</span>
-					</div>
-				</button>
-				<a href="/" class="header-logo" aria-label="All In Capital, home"><img src="images/logo.svg" alt="" /></a>
-				<a href="apply_now#faqs" class="btn btn-primary apply" aria-label="Apply">
-				<!--<a href="https://docs.google.com/forms/d/e/1FAIpQLScG-6BUoqKTN90KuyamN8U5Xrn0sseL3bYsIrL168A1rsDy0w/viewform" class="btn btn-primary apply">-->
-					<div class="marquee__inner" aria-hidden="true">
-						<span>Apply</span>
-						<span>Apply</span>
-						<span>Apply</span>
-						<span>Apply</span>
-					</div>
-				</a>
+	<header class="site-header" id="navbar">
+		<a href="/" class="site-brand" aria-label="All In Capital home"><img src="/images/logo.gif" alt="" width="101" height="84"></a>
+		<nav aria-label="Main" class="site-links">
+			<a href="/portfolio">Portfolio</a>
+			<a href="/#stories">Stories</a>
+			<a href="/#team">Team</a>
+			<a href="/thesis">Thesis</a>
+		</nav>
+		<a class="site-action" href="/apply_now">Apply <span class="ext" aria-hidden="true"></span></a>
+		<button class="directory-trigger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span></button>
+	</header>
+	<main id="main-content" tabindex="-1">
+	<section class="cover" aria-label="Introduction">
+		<div class="cover-copy">
+			<p class="eyebrow">All In Capital <span aria-hidden="true">/</span> India</p>
+			<h1>Going <span class="signature">all in<svg viewBox="0 0 154 11" fill="none" aria-hidden="true" focusable="false">
+				<path pathLength="1" d="M2 8.66667C26.3032 5.42579 50.8485 3.19981 75.5119 2L67.9598 9C95.4376 4.18342 123.875 2.82991 152 5" stroke="#ff534f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+			</svg></span><br>on founders.</h1>
+			<p class="standfirst">We lead pre-seed and seed rounds in Indian startups, with a community of founders behind every cheque.</p>
+			<div class="cover-links">
+				<a href="/apply_now" class="ink-link">Pitch us <span class="ext" aria-hidden="true"></span></a>
+				<a href="/portfolio" class="line-link">Our portfolio <span class="fwd" aria-hidden="true"></span></a>
 			</div>
-			<div id="menu" role="navigation" aria-label="Main">
-				<div class="menu">
-					<ul class="main-links">
-						<li><a href="portfolio">Portfolio</a></li>
-						<li><a href="https://allindiacapital.substack.com/" target="_blank">Blog</a></li>
-						<li><a href="apply_now#faqs">FAQs</a></li>
-						<!--<li><a href="allstars">AllStars</a></li>-->
-						<li><a href="https://allstars.allincapital.vc">AllStars</a></li>
-						<li><a href="https://founders.allincapital.vc/jobs" target="_blank" rel="noopener noreferrer">Jobs</a></li>
-					</ul>
-					<ul class="social-icons">
-						<li><a href="https://instagram.com/allin_capital?igshid=YmMyMTA2M2Y=" target="_blank" aria-label="All In Capital on Instagram"><img
-									src="images/icon-instagram.svg" alt="" /></a></li>
-						<li><a href="https://twitter.com/All_IN_Capital" target="_blank" aria-label="All In Capital on X (Twitter)"><img
-									src="images/icon-twitter.svg" alt="" /></a></li>
-						<li><a href="https://www.linkedin.com/company/all-india-capital/" target="_blank" aria-label="All In Capital on LinkedIn"><img
-									src="images/icon-linkedin.svg" alt="" /></a></li>
-					</ul>
+		</div>
+	</section>
+	<section class="imprint" id="companies" aria-label="Our companies">
+		<div class="imprint-head">
+			<a href="/portfolio">Our companies <span class="ext" aria-hidden="true"></span></a>
+			<button type="button" data-play aria-label="Pause company logos" hidden><span></span></button>
+		</div>
+		<div class="wordmarks">
+			<div class="logo-lane">
+				<div class="logo-run">
+					<img src="/images/edition/plazza.png" alt="Plazza">
+					<img src="/images/edition/astrobase.png" alt="Astrobase">
+					<img src="/images/edition/superliving.png" alt="SuperLiving">
+					<img src="/images/edition/spill-games.png" alt="Spill Games">
+					<img src="/images/edition/piersight.png" alt="PierSight">
+					<img src="/images/edition/supernova.png" alt="Supernova">
+					<img src="/images/edition/new-me.png" alt="NewMe">
+					<img src="/images/edition/broccoli.png" alt="Broccoli AI">
 				</div>
 			</div>
-		</header>
-
-		<section class="container banner" role="region" aria-label="Introduction">
-			<img src="images/logo.gif" alt="All In" class="logo large" />
-			<div class="banner-content">
-				<h1>Every creation that changed the course of humanity had a creator who went <span class="strike">All
-						In <div id="fp-05" class="lottie-imgs"> </div></span></h1>
-				<button type="button" class="arrow-move" aria-label="Scroll to main content">
-					<img src="images/arrow.png" alt="" />
-				</button>
-			</div>
-		</section>
-
-		<main id="main-content" class="home-main-content" tabindex="-1">
-			<section id="intro" class="container-wide">
-				<div class="container">
-					<div class="p-group">
-						<p>From Elon Musk betting his last dollar on Tesla to the Wright brothers flying in obscurity
-							for six years before the world took notice. Building something truly original and
-							world-changing has always required the builder to go All In.</p>
-					</div>
-					<div class="p-group">
-						<p>It takes everything you've got - time, capital, sweat, and tears. We respect and admire this
-							commitment that every founder makes as they start their company.</p>
-					</div>
-					<div class="p-group">
-						<p>We are here to back you with our capital, time and network and go All In with you as you take
-							the plunge.</p>
-						<p>We are - All In Capital.</p>
-					</div>
+			<div class="logo-lane">
+				<div class="logo-run">
+					<img src="/images/edition/parsec.png" alt="Parsec Aerospace">
+					<img src="/images/edition/nprep.png" alt="NPrep">
+					<img src="/images/edition/scalio.png" alt="Scalio">
+					<img src="/images/edition/salty.png" alt="Salty">
+					<img src="/images/edition/magma.png" alt="Magma">
+					<img src="/images/edition/returns.png" alt="Returns">
+					<img src="/images/edition/momsmade.png" alt="MomsMade">
 				</div>
-			</section>
+			</div>
+		</div>
+		<div class="track-record">
+			<p><strong>150+</strong>Founders backed</p>
+			<p><strong>2</strong>Funds</p>
+			<p><strong>Pre-seed &amp; seed</strong>Where we invest</p>
+		</div>
+	</section>
+	<section id="intro" class="container-wide">
+		<p class="eyebrow">Our conviction</p>
+		<h2>Every creator who’s changed something has gone <span class="strike">all in.<span id="fp-05" class="lottie-imgs"></span></span></h2>
+		<div class="archive">
+			<figure class="archive-photo">
+				<img src="/images/edition/wright-flyer-1903.webp" width="1600" height="1037" loading="lazy"
+					alt="Orville Wright pilots the Flyer just above the sand as Wilbur runs alongside.">
+				<figcaption>
+					<strong>The Wright Flyer’s first flight</strong>
+					<span>120 feet in 12 seconds · 17 December 1903</span>
+					<span>Photo by <a href="https://commons.wikimedia.org/wiki/File:First_flight2.jpg" target="_blank" rel="noopener noreferrer">John T. Daniels</a></span>
+				</figcaption>
+			</figure>
+			<figure class="archive-photo">
+				<img src="/images/edition/elon-musk-mariachi.webp" width="1024" height="575" loading="lazy"
+					alt="Elon Musk dancing with a mariachi band, holding maracas with one arm raised.">
+				<figcaption>
+					<strong>Elon Musk with a mariachi band</strong>
+					<span>Going all in — even on the celebration</span>
+				</figcaption>
+			</figure>
+		</div>
+		<div class="container">
+			<div class="p-group">
+				<p>From Elon Musk betting his last dollar on Tesla to the Wright brothers flying in obscurity
+					for six years before the world took notice. Building something truly original and
+					world-changing has always required the builder to go All In.</p>
+			</div>
+			<div class="p-group">
+				<p>It takes everything you've got - time, capital, sweat, and tears. We respect and admire this
+					commitment that every founder makes as they start their company.</p>
+				<p>We are here to back you with our capital, time and network and go All In with you as you take
+					the plunge.</p>
+				<p>We are - All In Capital.</p>
+				<a class="down" href="#approach">Our approach <img src="/images/arrow.png" alt=""></a>
+			</div>
+		</div>
+	</section>
 			<section id="content" class="container-wide">
-				<div class="founders">
-					<div class="container">
-						<div class="founders-intro">
-							<h2><span>All In Capital is a community of, and for founders, who are going All In</span></h2>
-							<p>We are a new type of VC fund that invests in Indian startups through a community of
-								founders, who help us identify the next generation of founders to back. They also help
-								support them through their company-building journey.</p>
-							<p>Founded by Kushal Bhagia &amp; Aditya Singh, we've partnered with 150+ founders so far.
-							</p>
-						</div>
+				<div class="founder-stories" id="stories">
+					<h2>We've already helped 150+ <br />founders go all in</h2>
+					<div class="container-small">
+						<div class="founder-stories-cards">
+							<div class="story-track">
+							<a href="/broccoli_founder_story" class="founder-card">
+								<div>
+									<img src="/images/fs-banner-img-broccoli.png" type="image/png" alt="" sizes="170px" />
+									<h3>Broccoli AI</h3>
+									<span class="byline">AJ, Founder &amp; CEO</span>
+									<p>True friends and mentors from Day 0</p>
+								</div>
+							</a>
 
-						<!--<div class="founder-details">
-							<div>
-								<a href="#teambio-01" rel="modal:open">
-									<img src="images/founder-kushal-img@3x.png" type="image/png" alt="Kushal Bhagia" width="160px" />
-									<div class="founder-text">
-										<h3>Kushal Bhagia</h3>
-										<span>Founding Partner</span>
-									</div>
-								</a>
-							</div>
-							<div>
-								<a href="#teambio-02" rel="modal:open">
-									<img src="images/founder-aditya-img@3x.png" type="image/png" alt="Aditya Singh" width="160px" />
-									<div class="founder-text">
-										<h3>Aditya Singh</h3>
-										<span>Founding Partner</span>
-									</div>
-								</a>
-							</div>
-						</div>-->
-						
-						<div class="founder-details founderTeam-details">
-						    <div>
-								<a href="#teambio-01" rel="modal:open">
-									<img src="images/founder-kushal-img@3x.png" type="image/png" alt="Kushal Bhagia" width="160px" />
-									<div class="founder-text">
-										<h3>Kushal Bhagia</h3>
-										<span>Founding Partner</span>
-									</div>
-								</a>
-							</div>
-							<div>
-								<a href="#teambio-02" rel="modal:open">
-									<img src="images/founder-aditya-img@3x.png" type="image/png" alt="Aditya Singh" width="160px" />
-									<div class="founder-text">
-										<h3>Aditya Singh</h3>
-										<span>Founding Partner</span>
-									</div>
-								</a>
-							</div>
-							
-							<div>
-								<a href="#teambio-05" rel="modal:open">
-									<img src="images/associate-simran-img@3x.png" type="image/png" alt="Simran Patel" width="160px" />
-									<div class="founder-text">
-										<h3>Simran Patel</h3>
-										<span>Vice President</span>
-									</div>
-								</a>
-							</div>
-							<div>
-							    <a href="#teambio-03" rel="modal:open">
-									<img src="images/analyst-disha-img@3x.png" type="image/png" alt="Disha Choudhary" width="160px" />
-									<div class="founder-text">
-										<h3>Disha Choudhary</h3>
-										<span>Analyst</span>
-									</div>
-								</a>
-							</div>
-							<div>
-								<a href="#teambio-07" rel="modal:open">
-									<img src="images/analyst-aarjav-img@3x.png" type="image/png" alt="Aarjav Shah" width="160px" />
-									<div class="founder-text">
-										<h3>Aarjav Shah</h3>
-										<span>Analyst</span>
-									</div>
-								</a>
-							</div>
-							<div>
-								<a href="#teambio-08" rel="modal:open">
-									<img src="images/analyst-aditya2-img@3x.png" type="image/png" alt="Aditya Singh" width="160px" />
-									<div class="founder-text">
-										<h3>Aditya Singh</h3>
-										<span>Analyst</span>
-									</div>
-								</a>
-							</div>
-							<div>
-								<a href="#teambio-09" rel="modal:open">
-									<img src="images/director-siddharth-img@3x.png" type="image/png" alt="Siddharth Dialani" width="160px" />
-									<div class="founder-text">
-										<h3>Siddharth Dialani</h3>
-										<span>Director of Portfolio Support</span>
-									</div>
-								</a>
-							</div>
-							<div>
-								<a href="#teambio-06" rel="modal:open">
-									<img src="images/finance-lead-trupti-img@3x.png" type="image/png" alt="Trupti Sawant" width="160px" />
-									<div class="founder-text">
-										<h3>Trupti Sawant</h3>
-										<span>Finance Lead</span>
-									</div>
-								</a>
-							</div>
+							<a href="/magma_founder_story" class="founder-card">
+								<div>
+									<img src="/images/fs-banner-img-magma.png" type="image/png" alt="" sizes="170px" />
+									<h3>Magma</h3>
+									<span class="byline">Neal Thakker, Founder &amp; CEO</span>
+									<p>One of the first funds to take a bet on Magma in our first round</p>
+								</div>
+							</a>
+
+							<a href="/newme_founder_story" class="founder-card">
+								<div>
+									<img src="/images/fs-banner-img-newme.png" type="image/png" alt="" sizes="170px" />
+									<h3>NewMe</h3>
+									<span class="byline">Sumit Jasoria, Co-founder &amp; CEO</span>
+									<p>Early conviction, steady guidance, and  midnight friends.</p>
+								</div>
+							</a>
+
+							<a href="/piersight_founder_story" class="founder-card">
+								<div>
+									<img src="/images/fs-banner-img-piersight.png" type="image/png" alt="" sizes="170px" />
+									<h3>PierSight</h3>
+									<span class="byline">Gaurav &amp; Vinit, Co-founders</span>
+									<p>From First call to Term sheet in 11 days</p>
+								</div>
+							</a>
+
+						<!--<a href="/masterchow_founder_story" class="founder-card">
+								<div>
+									<img src="/images/card-img-01@1x.png"
+										srcset="/images/card-img-01@3x.png 510w, /images/card-img-01@2x.png 340w, /images/card-img-01@1x.png 170w"
+										type="image/png" alt="" sizes="170px" />
+									<h3>MasterChow</h3>
+									<p>Helped connect us to the lead investors of both our rounds!</p>
+								</div>
+							</a>
+
+							<a href="/mailmodo_founder_story" class="founder-card">
+								<div>
+									<img src="/images/card-img-02@1x.png"
+										srcset="/images/card-img-02@3x.png 510w, /images/card-img-02@2x.png 340w, /images/card-img-02@1x.png 170w"
+										type="image/png" alt="" sizes="170px" />
+									<h3>MailModo</h3>
+									<p>From introduction to leading the pre-seed round, all in just 2 weeks</p>
+								</div>
+							</a>
+
+							<a href="/wint_wealth_founder_story" class="founder-card">
+								<div>
+									<img src="/images/card-img-03@1x.png"
+										srcset="/images/card-img-03@3x.png 510w, /images/card-img-03@2x.png 340w, /images/card-img-03@1x.png 170w"
+										type="image/png" alt="" sizes="170px" />
+									<h3>Wint Wealth</h3>
+									<p>Helping at every step of the journey</p>
+								</div>
+							</a>
+
+							<a href="/anar_founder_story" class="founder-card">
+								<div>
+									<img src="/images/card-img-04@1x.png"
+										srcset="/images/card-img-04@3x.png 510w, /images/card-img-04@2x.png 340w, /images/card-img-04@1x.png 170w"
+										type="image/png" alt="" sizes="170px" />
+									<h3>Anar</h3>
+									<p>Smallest cheque turned out to be the largest value-add!</p>
+								</div>
+							</a>-->
+						</div>
 						</div>
 					</div>
+					<div class="all-stories"><a href="/portfolio" class="hover-effect">See our Portfolio</a></div>
 				</div>
 
-				<div class="partner-network">
-					<h3>And of course, <a href="/angel-network" class="allstars-link">our partner network</a></h3>
-					<div class="partners-list-wrap">
-						<ul class="partners-list">
-							<li>
-								<a href="#partnerbio-02" rel="modal:open">
-									<img src="images/partner-img-02@1x.png"
-										srcset="images/partner-img-02@3x.png 360w, images/partner-img-02@2x.png 240w, images/partner-img-02@1x.png 120w"
-										alt="Vidit Aatrey" type="image/png" sizes="120px" />
-									<h4>Vidit Aatrey</h4>
-									<p>Founder, Meesho</p>
-								</a>
-							</li>
-							<li>
-								<a href="#partnerbio-03" rel="modal:open">
-									<img src="images/partner-img-03@1x.png"
-										srcset="images/partner-img-03@3x.png 360w, images/partner-img-03@2x.png 240w, images/partner-img-03@1x.png 120w"
-										alt="Aprameya Radhakrishna" type="image/png" sizes="120px" />
-									<h4>Aprameya Radhakrishna</h4>
-									<p>Founder, Koo & TFS</p>
-								</a>
-							</li>
-							<li>
-								<a href="#partnerbio-04" rel="modal:open">
-									<img src="images/partner-img-04@1x.png"
-										srcset="images/partner-img-04@3x.png 360w, images/partner-img-04@2x.png 240w, images/partner-img-04@1x.png 120w"
-										alt="Srikrishnan Ganesha" type="image/png" sizes="120px" />
-									<h4>Srikrishnan Ganesha</h4>
-									<p>Founder, Rocketlane</p>
-								</a>
-							</li>
-							<li>
-								<a href="#partnerbio-05" rel="modal:open">
-									<img src="images/partner-img-05@1x.png"
-										srcset="images/partner-img-05@3x.png 360w, images/partner-img-05@2x.png 240w, images/partner-img-05@1x.png 120w"
-										alt="Farooq Adam" type="image/png" sizes="120px" />
-									<h4>Farooq Adam</h4>
-									<p>Founder, Fynd</p>
-								</a>
-							</li>
-							<li>
-								<a href="#partnerbio-06" rel="modal:open">
-									<img src="images/partner-img-06@1x.png"
-										srcset="images/partner-img-06@3x.png 360w, images/partner-img-06@2x.png 240w, images/partner-img-06@1x.png 120w"
-										alt="Shubh Malhotra" type="image/png" sizes="120px" />
-									<h4>Shubh Malhotra</h4>
-									<p>Founder, Mobile Premier League</p>
-								</a>
-							</li>
-							<li>
-								<a href="#partnerbio-07" rel="modal:open">
-									<img src="images/partner-img-07@1x.png"
-										srcset="images/partner-img-07@3x.png 360w, images/partner-img-07@2x.png 240w, images/partner-img-07@1x.png 120w"
-										alt="Harsh Shah" type="image/png" sizes="120px" />
-									<h4>Harsh Shah</h4>
-									<p>Founder, Fynd</p>
-								</a>
-							</li>
-							<li>
-								<a href="#partnerbio-08" rel="modal:open">
-									<img src="images/partner-img-08@1x.png"
-										srcset="images/partner-img-08@3x.png 360w, images/partner-img-08@2x.png 240w, images/partner-img-08@1x.png 120w"
-										alt="Harpreet Grover" type="image/png" sizes="120px" />
-									<h4>Harpreet Grover</h4>
-									<p>Founder, Co Cubes</p>
-								</a>
-							</li>
-							<li>
-								<a href="#partnerbio-09" rel="modal:open">
-									<img src="images/partner-img-09@1x.png"
-										srcset="images/partner-img-09@3x.png 360w, images/partner-img-09@2x.png 240w, images/partner-img-09@1x.png 120w"
-										alt="Pravin Jadav" type="image/png" sizes="120px" />
-									<h4>Pravin Jadav</h4>
-									<p>Founder, DhanApp</p>
-								</a>
-							</li>
-							<li>
-								<a href="#partnerbio-10" rel="modal:open">
-									<img src="images/partner-img-10@1x.png"
-										srcset="images/partner-img-10@3x.png 360w, images/partner-img-10@2x.png 240w, images/partner-img-10@1x.png 120w"
-										alt="Pawan Gupta" type="image/png" sizes="120px" />
-									<h4>Pawan Gupta</h4>
-									<p>Founder, Fashinza</p>
-								</a>
-							</li>
-							<li>
-								<a href="#partnerbio-11" rel="modal:open">
-									<img src="images/partner-img-11@1x.png"
-										srcset="images/partner-img-11@3x.png 360w, images/partner-img-11@2x.png 240w, images/partner-img-11@1x.png 120w"
-										alt="Deepak Diwakar" type="image/png" sizes="120px" />
-									<h4>Deepak Diwakar</h4>
-									<p>Co-founder, Mindtickle</p>
-								</a>
-							</li>
-							<li>
-								<a href="#partnerbio-12" rel="modal:open">
-									<img src="images/partner-img-12@1x.png"
-										srcset="images/partner-img-12@3x.png 360w, images/partner-img-12@2x.png 240w, images/partner-img-12@1x.png 120w"
-										alt="Gireesh Subramanium" type="image/png" sizes="120px" />
-									<h4>Gireesh Subramanium</h4>
-									<p>CPO, Zeta</p>
-								</a>
-							</li>
-							<li>
-								<a href="#partnerbio-15" rel="modal:open">
-									<img src="images/partner-img-15@1x.png"
-										srcset="images/partner-img-15@3x.png 360w, images/partner-img-15@2x.png 240w, images/partner-img-15@1x.png 120w"
-										alt="Varun Sadana" type="image/png" sizes="120px" />
-									<h4>Varun Sadana</h4>
-									<p>Founder, SuperTails</p>
-								</a>
-							</li>
-						</ul>
-					</div>
-				</div>
-
-				<div class="funding">
+				<div class="funding" id="approach">
 					<div class="container">
 						<div class="funding-intro">
+							<p class="eyebrow">Our approach</p>
 							<h2>We provide more than just funding</h2>
 							<p>We invest <strong>USD 250K to 600K</strong> and lead pre-seed/seed rounds in Indian startups. We are usually the first ones to commit and wire so you can continue building!</p>
 							<p>But beyond that you also get :</p>
@@ -376,494 +253,712 @@
 					</div>
 				</div>
 
-				<div class="founder-stories">
-					<h2>We've already helped 150+ <br />founders go all in</h2>
-					<div class="container-small">
-						<div class="founder-stories-cards">
-							<div class="owl-carousel">
-							<a href="/broccoli_founder_story" class="founder-card">
-								<div>
-									<img src="images/fs-banner-img-broccoli.png" type="image/png" alt="a" sizes="170px" />
-									<h3>Broccoli AI</h3>
-									<p>True friends and mentors from Day 0</p>
-								</div>
-							</a>
-
-							<a href="/magma_founder_story" class="founder-card">
-								<div>
-									<img src="images/fs-banner-img-magma.png" type="image/png" alt="" sizes="170px" />
-									<h3>Magma</h3>
-									<p>One of the first funds to take a bet on Magma in our first round</p>
-								</div>
-							</a>
-
-							<a href="/newme_founder_story" class="founder-card">
-								<div>
-									<img src="images/fs-banner-img-newme.png" type="image/png" alt="" sizes="170px" />
-									<h3>NewMe</h3>
-									<p>Early conviction, steady guidance, and  midnight friends.</p>
-								</div>
-							</a>
-
-							<a href="/piersight_founder_story" class="founder-card">
-								<div>
-									<img src="images/fs-banner-img-piersight.png" type="image/png" alt="" sizes="170px" />
-									<h3>PierSight</h3>
-									<p>From First call to Term sheet in 11 days</p>
-								</div>
-							</a>
-
-						<!--<a href="masterchow_founder_story" class="founder-card">
-								<div>
-									<img src="images/card-img-01@1x.png"
-										srcset="images/card-img-01@3x.png 510w, images/card-img-01@2x.png 340w, images/card-img-01@1x.png 170w"
-										type="image/png" alt="a" sizes="170px" />
-									<h3>MasterChow</h3>
-									<p>Helped connect us to the lead investors of both our rounds!</p>
-								</div>
-							</a>
-
-							<a href="mailmodo_founder_story" class="founder-card">
-								<div>
-									<img src="images/card-img-02@1x.png"
-										srcset="images/card-img-02@3x.png 510w, images/card-img-02@2x.png 340w, images/card-img-02@1x.png 170w"
-										type="image/png" alt="" sizes="170px" />
-									<h3>MailModo</h3>
-									<p>From introduction to leading the pre-seed round, all in just 2 weeks</p>
-								</div>
-							</a>
-
-							<a href="wint_wealth_founder_story" class="founder-card">
-								<div>
-									<img src="images/card-img-03@1x.png"
-										srcset="images/card-img-03@3x.png 510w, images/card-img-03@2x.png 340w, images/card-img-03@1x.png 170w"
-										type="image/png" alt="" sizes="170px" />
-									<h3>Wint Wealth</h3>
-									<p>Helping at every step of the journey</p>
-								</div>
-							</a>
-
-							<a href="anar_founder_story" class="founder-card">
-								<div>
-									<img src="images/card-img-04@1x.png"
-										srcset="images/card-img-04@3x.png 510w, images/card-img-04@2x.png 340w, images/card-img-04@1x.png 170w"
-										type="image/png" alt="" sizes="170px" />
-									<h3>Anar</h3>
-									<p>Smallest cheque turned out to be the largest value-add!</p>
-								</div>
-							</a>-->
+				<div class="founders" id="team">
+					<div class="container">
+						<div class="founders-intro">
+							<p class="eyebrow">The team</p>
+							<h2><span>All In Capital is a community of, and for founders, who are going All In</span></h2>
+							<p>We are a new type of VC fund that invests in Indian startups through a community of
+								founders, who help us identify the next generation of founders to back. They also help
+								support them through their company-building journey.</p>
+							<p>Founded by Kushal Bhagia &amp; Aditya Singh, we've partnered with 150+ founders so far.
+							</p>
 						</div>
+
+						<!--<div class="founder-details">
+							<div>
+								<a href="#teambio-01" rel="modal:open">
+									<img loading="lazy" src="/images/founder-kushal-img@3x.png" type="image/png" alt="Kushal Bhagia" width="160px" />
+									<div class="founder-text">
+										<h3>Kushal Bhagia</h3>
+										<span>Founding Partner</span>
+									</div>
+								</a>
+							</div>
+							<div>
+								<a href="#teambio-02" rel="modal:open">
+									<img loading="lazy" src="/images/founder-aditya-img@3x.png" type="image/png" alt="Aditya Singh" width="160px" />
+									<div class="founder-text">
+										<h3>Aditya Singh</h3>
+										<span>Founding Partner</span>
+									</div>
+								</a>
+							</div>
+						</div>-->
+
+						<div class="founder-details founderTeam-details">
+						    <div>
+								<a href="#teambio-01" rel="modal:open">
+									<img loading="lazy" src="/images/founder-kushal-img@3x.png" type="image/png" alt="Kushal Bhagia" width="160px" />
+									<div class="founder-text">
+										<h3>Kushal Bhagia</h3>
+										<span>Founding Partner</span>
+									</div>
+								</a>
+							</div>
+							<div>
+								<a href="#teambio-02" rel="modal:open">
+									<img loading="lazy" src="/images/founder-aditya-img@3x.png" type="image/png" alt="Aditya Singh" width="160px" />
+									<div class="founder-text">
+										<h3>Aditya Singh</h3>
+										<span>Founding Partner</span>
+									</div>
+								</a>
+							</div>
+
+							<div>
+								<a href="#teambio-05" rel="modal:open">
+									<img loading="lazy" src="/images/associate-simran-img@3x.png" type="image/png" alt="Simran Patel" width="160px" />
+									<div class="founder-text">
+										<h3>Simran Patel</h3>
+										<span>Vice President</span>
+									</div>
+								</a>
+							</div>
+							<div>
+								<a href="#teambio-09" rel="modal:open">
+									<img loading="lazy" src="/images/director-siddharth-img@3x.png" type="image/png" alt="Siddharth Dialani" width="160px" />
+									<div class="founder-text">
+										<h3>Siddharth Dialani</h3>
+										<span>Director</span>
+									</div>
+								</a>
+							</div>
+							<div>
+							    <a href="#teambio-03" rel="modal:open">
+									<img loading="lazy" src="/images/analyst-disha-img@3x.png" type="image/png" alt="Disha Choudhary" width="160px" />
+									<div class="founder-text">
+										<h3>Disha Choudhary</h3>
+										<span>Analyst</span>
+									</div>
+								</a>
+							</div>
+							<div>
+								<a href="#teambio-07" rel="modal:open">
+									<img loading="lazy" src="/images/analyst-aarjav-img@3x.png" type="image/png" alt="Aarjav Shah" width="160px" />
+									<div class="founder-text">
+										<h3>Aarjav Shah</h3>
+										<span>Analyst</span>
+									</div>
+								</a>
+							</div>
+							<div>
+								<a href="#teambio-08" rel="modal:open">
+									<img loading="lazy" src="/images/analyst-aditya2-img@3x.png" type="image/png" alt="Aditya Singh" width="160px" />
+									<div class="founder-text">
+										<h3>Aditya Singh</h3>
+										<span>Analyst</span>
+									</div>
+								</a>
+							</div>
+							<div>
+								<a href="#teambio-06" rel="modal:open">
+									<img loading="lazy" src="/images/finance-lead-trupti-img@3x.png" type="image/png" alt="Trupti Sawant" width="160px" />
+									<div class="founder-text">
+										<h3>Trupti Sawant</h3>
+										<span>Finance Lead</span>
+									</div>
+								</a>
+							</div>
 						</div>
 					</div>
-					<div class="all-stories"><a href="portfolio" class="hover-effect">See our Portfolio</a></div>
+				</div>
+
+				<div class="partner-network">
+					<h3>And of course, <a href="/angel-network" class="allstars-link">our partner network</a></h3>
+					<div class="partners-list-wrap">
+						<ul class="partners-list">
+							<li>
+								<a href="#partnerbio-02" rel="modal:open">
+									<img loading="lazy" src="/images/partner-img-02@1x.png"
+										srcset="/images/partner-img-02@3x.png 360w, /images/partner-img-02@2x.png 240w, /images/partner-img-02@1x.png 120w"
+										alt="Vidit Aatrey" type="image/png" sizes="120px" />
+									<h4>Vidit Aatrey</h4>
+									<p>Founder, Meesho</p>
+								</a>
+							</li>
+							<li>
+								<a href="#partnerbio-03" rel="modal:open">
+									<img loading="lazy" src="/images/partner-img-03@1x.png"
+										srcset="/images/partner-img-03@3x.png 360w, /images/partner-img-03@2x.png 240w, /images/partner-img-03@1x.png 120w"
+										alt="Aprameya Radhakrishna" type="image/png" sizes="120px" />
+									<h4>Aprameya Radhakrishna</h4>
+									<p>Founder, Koo & TFS</p>
+								</a>
+							</li>
+							<li>
+								<a href="#partnerbio-04" rel="modal:open">
+									<img loading="lazy" src="/images/partner-img-04@1x.png"
+										srcset="/images/partner-img-04@3x.png 360w, /images/partner-img-04@2x.png 240w, /images/partner-img-04@1x.png 120w"
+										alt="Srikrishnan Ganesan" type="image/png" sizes="120px" />
+									<h4>Srikrishnan Ganesan</h4>
+									<p>Founder, Rocketlane</p>
+								</a>
+							</li>
+							<li>
+								<a href="#partnerbio-05" rel="modal:open">
+									<img loading="lazy" src="/images/partner-img-05@1x.png"
+										srcset="/images/partner-img-05@3x.png 360w, /images/partner-img-05@2x.png 240w, /images/partner-img-05@1x.png 120w"
+										alt="Farooq Adam" type="image/png" sizes="120px" />
+									<h4>Farooq Adam</h4>
+									<p>Founder, Fynd</p>
+								</a>
+							</li>
+							<li>
+								<a href="#partnerbio-06" rel="modal:open">
+									<img loading="lazy" src="/images/partner-img-06@1x.png"
+										srcset="/images/partner-img-06@3x.png 360w, /images/partner-img-06@2x.png 240w, /images/partner-img-06@1x.png 120w"
+										alt="Shubh Malhotra" type="image/png" sizes="120px" />
+									<h4>Shubh Malhotra</h4>
+									<p>Founder, Mobile Premier League</p>
+								</a>
+							</li>
+							<li>
+								<a href="#partnerbio-07" rel="modal:open">
+									<img loading="lazy" src="/images/partner-img-07@1x.png"
+										srcset="/images/partner-img-07@3x.png 360w, /images/partner-img-07@2x.png 240w, /images/partner-img-07@1x.png 120w"
+										alt="Harsh Shah" type="image/png" sizes="120px" />
+									<h4>Harsh Shah</h4>
+									<p>Founder, Fynd</p>
+								</a>
+							</li>
+							<li>
+								<a href="#partnerbio-08" rel="modal:open">
+									<img loading="lazy" src="/images/partner-img-08@1x.png"
+										srcset="/images/partner-img-08@3x.png 360w, /images/partner-img-08@2x.png 240w, /images/partner-img-08@1x.png 120w"
+										alt="Harpreet Grover" type="image/png" sizes="120px" />
+									<h4>Harpreet Grover</h4>
+									<p>Founder, Co Cubes</p>
+								</a>
+							</li>
+							<li>
+								<a href="#partnerbio-09" rel="modal:open">
+									<img loading="lazy" src="/images/partner-img-09@1x.png"
+										srcset="/images/partner-img-09@3x.png 360w, /images/partner-img-09@2x.png 240w, /images/partner-img-09@1x.png 120w"
+										alt="Pravin Jadav" type="image/png" sizes="120px" />
+									<h4>Pravin Jadav</h4>
+									<p>Founder, DhanApp</p>
+								</a>
+							</li>
+							<li>
+								<a href="#partnerbio-10" rel="modal:open">
+									<img loading="lazy" src="/images/partner-img-10@1x.png"
+										srcset="/images/partner-img-10@3x.png 360w, /images/partner-img-10@2x.png 240w, /images/partner-img-10@1x.png 120w"
+										alt="Pawan Gupta" type="image/png" sizes="120px" />
+									<h4>Pawan Gupta</h4>
+									<p>Founder, Fashinza</p>
+								</a>
+							</li>
+							<li>
+								<a href="#partnerbio-11" rel="modal:open">
+									<img loading="lazy" src="/images/partner-img-11@1x.png"
+										srcset="/images/partner-img-11@3x.png 360w, /images/partner-img-11@2x.png 240w, /images/partner-img-11@1x.png 120w"
+										alt="Deepak Diwakar" type="image/png" sizes="120px" />
+									<h4>Deepak Diwakar</h4>
+									<p>Co-founder, Mindtickle</p>
+								</a>
+							</li>
+							<li>
+								<a href="#partnerbio-15" rel="modal:open">
+									<img loading="lazy" src="/images/partner-img-15@1x.png"
+										srcset="/images/partner-img-15@3x.png 360w, /images/partner-img-15@2x.png 240w, /images/partner-img-15@1x.png 120w"
+										alt="Varun Sadana" type="image/png" sizes="120px" />
+									<h4>Varun Sadana</h4>
+									<p>Founder, SuperTails</p>
+								</a>
+							</li>
+							<li>
+								<a href="#partnerbio-16" rel="modal:open">
+									<img loading="lazy" src="/images/partner-img-16@1x.png"
+										srcset="/images/partner-img-16@3x.png 360w, /images/partner-img-16@2x.png 240w, /images/partner-img-16@1x.png 120w"
+										alt="Saurya Prakash Sinha" type="image/png" sizes="120px" />
+									<h4>Saurya Prakash Sinha</h4>
+									<p>Founder, Recko</p>
+								</a>
+							</li>
+							<li>
+								<a href="#partnerbio-17" rel="modal:open">
+									<img loading="lazy" src="/images/partner-img-17@1x.png"
+										srcset="/images/partner-img-17@3x.png 360w, /images/partner-img-17@2x.png 240w, /images/partner-img-17@1x.png 120w"
+										alt="Sriharsha Majety" type="image/png" sizes="120px" />
+									<h4>Sriharsha Majety</h4>
+									<p>Founder, Swiggy</p>
+								</a>
+							</li>
+							<li>
+								<a href="#partnerbio-18" rel="modal:open">
+									<img loading="lazy" src="/images/partner-img-18@1x.png"
+										srcset="/images/partner-img-18@3x.png 360w, /images/partner-img-18@2x.png 240w, /images/partner-img-18@1x.png 120w"
+										alt="Ishendra Agarwal" type="image/png" sizes="120px" />
+									<h4>Ishendra Agarwal</h4>
+									<p>Founder, Giva</p>
+								</a>
+							</li>
+							<li>
+								<a href="#partnerbio-19" rel="modal:open">
+									<img loading="lazy" src="/images/partner-img-19@1x.png"
+										srcset="/images/partner-img-19@3x.png 360w, /images/partner-img-19@2x.png 240w, /images/partner-img-19@1x.png 120w"
+										alt="Sangeet Agrawal" type="image/png" sizes="120px" />
+									<h4>Sangeet Agrawal</h4>
+									<p>Founder, Mokobara</p>
+								</a>
+							</li>
+						</ul>
+					</div>
 				</div>
 
 				<div class="apply-here container">
 					<h2>Let's go all in together.</h2>
-					<a href="apply_now" class="strike">Apply here<div id="fp-06" class="lottie-imgs"> </div></a>
+					<a href="/apply_now" class="strike">Apply here<span id="fp-06" class="lottie-imgs" aria-hidden="true"></span></a>
 				</div>
 
-				<footer class="container">
+				<footer class="site-footer">
+					<a class="footer-brand" href="/" aria-label="All In Capital home"><img src="/images/logo.gif" alt="" width="101" height="84"></a>
+					<nav aria-label="Footer"><a href="/portfolio">Portfolio</a><a href="/#team">Team</a><a href="/thesis">Thesis</a><a href="/apply_now">Apply</a><a href="/apply_now#faqs">FAQs</a><a href="https://allstars.allincapital.vc">AllStars</a><a href="https://founders.allincapital.vc/jobs" target="_blank" rel="noopener noreferrer">Jobs <span class="ext" aria-hidden="true"></span></a><a href="https://allindiacapital.substack.com/" target="_blank" rel="noopener noreferrer">Blog <span class="ext" aria-hidden="true"></span></a></nav>
 					<ul class="social-icons">
-						<li><a href="https://instagram.com/allin_capital?igshid=YmMyMTA2M2Y=" target="_blank" aria-label="All In Capital on Instagram"><img src="images/icon-instagram.svg" alt="" /></a></li>
-						<li><a href="https://twitter.com/All_IN_Capital" target="_blank" aria-label="All In Capital on X (Twitter)"><img src="images/icon-twitter.svg" alt="" /></a></li>
-						<li><a href="https://www.linkedin.com/company/all-india-capital/" target="_blank" aria-label="All In Capital on LinkedIn"><img src="images/icon-linkedin.svg" alt="" /></a></li>
+						<li><a href="https://instagram.com/allin_capital?igshid=YmMyMTA2M2Y=" target="_blank" aria-label="All In Capital on Instagram"><img src="/images/icon-instagram.svg" alt="" /></a></li>
+						<li><a href="https://x.com/All_IN_Capital" target="_blank" aria-label="All In Capital on X (Twitter)"><img src="/images/icon-twitter.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/company/all-india-capital/" target="_blank" aria-label="All In Capital on LinkedIn"><img src="/images/icon-linkedin.svg" alt="" /></a></li>
 					</ul>
-					<strong>SEBI REGISTRATION DETAILS</strong></p><p>All In Capital Fund II ("Fund") (a scheme of All In Capital Trust) ("Trust") is registered with SEBI as a Category II Alternative Investment Fund with effect from 6th May 2024 with the Registration Number IN/AIF2/24-25/1512. Founder Capital Advisors LLP is the Investment Manager, Orbis Trusteeship Services Private Limited is the Trustee, & KRB Ventures LLP is the Sponsor to the Fund.<br><br>Our address for Sponsor , Fund , Investment Manager :- 522, Corporate Center, Nirmal Lifestyles, LBS Marg, Mulund West, Mumbai - 400080</br></br> &copy; Copyright 2022, Founder Capital Advisors LLP</p>
+					<strong>SEBI REGISTRATION DETAILS</strong><p>All In Capital Fund II ("Fund") (a scheme of All In Capital Trust) ("Trust") is registered with SEBI as a Category II Alternative Investment Fund with effect from 6th May 2024 with the Registration Number IN/AIF2/24-25/1512. Founder Capital Advisors LLP is the Investment Manager, Orbis Trusteeship Services Private Limited is the Trustee, & KRB Ventures LLP is the Sponsor to the Fund.<br><br>Our address for Sponsor , Fund , Investment Manager :- 522, Corporate Center, Nirmal Lifestyles, LBS Marg, Mulund West, Mumbai - 400080<br><br>Visitors address :- 12, 4th A Main Rd, Indira Nagar II Stage, Hoysala Nagar, Indiranagar, Bengaluru, Karnataka 560008<br><br> &copy; Copyright 2022, Founder Capital Advisors LLP</p>
 				</footer>
 			</section>
 		</main>
-	</div>
 
 	<div class="overlay">
-		<div id="teambio-01">
+		<dialog id="teambio-01">
 			<div class="team-bio-popup">
 				<div class="popup">
-					<img src="images/founder-kushal-img@3x.png" type="image/png" alt="Kushal Bhagia" width="160px" />
+					<img loading="lazy" src="/images/founder-kushal-img@3x.png" type="image/png" alt="Kushal Bhagia" width="160px" />
 					<h3>Kushal Bhagia</h3>
 					<span class="designation">Founding Partners, All In Capital</span>
 					<ul class="social-icon">
-						<li><a href="https://twitter.com/kushalbhagia" target="_blank" aria-label="Kushal Bhagia on X (Twitter)"><img src="images/icon-twitter-circle.svg" alt="" /></a></li>
-						<li><a href="https://www.linkedin.com/in/kushalbhagia/" target="_blank" aria-label="Kushal Bhagia on LinkedIn"><img src="images/icon-linkedin-circle.svg" alt="" /></a></li>
+						<li><a href="https://x.com/kushalbhagia" target="_blank" aria-label="Kushal Bhagia on X (Twitter)"><img src="/images/icon-twitter-circle.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/in/kushalbhagia/" target="_blank" aria-label="Kushal Bhagia on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
 					</ul>
 					<p>Kushal is the founder of All In Capital. He's been working with tech startups - either as a builder or as an investor since 2010 when he launched his first company from his BITS Goa hostel room. He subsequently founded Nayi Disha Studios - a gaming company that built educational games for kindergarteners, worked with upGrad as their first BD hire, and built a pre-seed fund called First Cheque where he invested in 100+ startups via a network of some of India's best founder angels. Three years of working with founders at the earliest stages made him feel 'founder-market-fit' for the first time in his life and he decided to go All In and launch his own fund!.</p>
 					<p>Apart from helping build companies and backing founders, Kushal loves reading books, broadcasting his thoughts on Twitter, and heading back to the beaches of Goa every chance he gets! You can reach him on <a href="mailto:kb&#64;allincapital.vc">kb&#64;allincapital.vc</a>!</p>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="teambio-02">
+		<dialog id="teambio-02">
 			<div class="team-bio-popup">
 				<div class="popup">
-					<img src="images/founder-aditya-img@3x.png" type="image/png" alt="Aditya Singh" width="160px" />
+					<img loading="lazy" src="/images/founder-aditya-img@3x.png" type="image/png" alt="Aditya Singh" width="160px" />
 					<h3>Aditya Singh</h3>
 					<span class="designation">Founding Partners</span>
 					<ul class="social-icon">
-						<li><a href="https://twitter.com/allin_adi" target="_blank" aria-label="Aditya Singh on X (Twitter)"><img src="images/icon-twitter-circle.svg" alt="" /></a></li>
-						<li><a href="https://www.linkedin.com/in/aditya-singh-581bb813a/" target="_blank" aria-label="Aditya Singh on LinkedIn"><img src="images/icon-linkedin-circle.svg" alt="" /></a></li>
+						<li><a href="https://x.com/allin_adi" target="_blank" aria-label="Aditya Singh on X (Twitter)"><img src="/images/icon-twitter-circle.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/in/aditya-singh-581bb813a/" target="_blank" aria-label="Aditya Singh on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
 					</ul>
 					<p>Aditya is the co-founder of All In Capital. He started his journey in the startup ecosystem in 2012 as an entrepreneur. Over nine years, Aditya wore multiple hats, built India's first forex marketplace Bookmyforex.com (acquired by MakeMyTrip), did startup BD at Amazon, and angel invested in 50+ companies. Before All In Capital, he was founding principal at Stride Ventures India's leading venture debt fund with $150M in AUM.</p>
 					<p>Apart from working with startups, Aditya loves playing sports and hitting the gym, he is a certified Crossfit trainer. You can reach him on <a href="mailto:as&#64;allincapital.vc">as&#64;allincapital.vc</a>!</p>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
-		
-		<div id="teambio-03">
+		</dialog>
+
+		<dialog id="teambio-03">
 			<div class="team-bio-popup">
 				<div class="popup">
-					<img src="images/analyst-disha-img@3x.png" type="image/png" alt="Disha Choudhary" width="160px" />
+					<img loading="lazy" src="/images/analyst-disha-img@3x.png" type="image/png" alt="Disha Choudhary" width="160px" />
 					<h3>Disha Choudhary</h3>
 					<span class="designation">Analyst</span>
 					<ul class="social-icon">
-						<li><a href="https://www.linkedin.com/in/disha-choudhary-526140206/" target="_blank" aria-label="Disha Choudhary on LinkedIn"><img src="images/icon-linkedin-circle.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/in/disha-choudhary-526140206/" target="_blank" aria-label="Disha Choudhary on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
 					</ul>
 					<p>Disha joined All In Capital in 2025. Prior to joining All In, she was part of the investment team at GSV Ventures, where she led India investments and portfolio management.</p>
 					<p>She holds a Bachelor's degree in Economics from IIT Kanpur. During her time at IIT, she was actively involved in the Alumni Association and the Entrepreneurship Cell, experiences that sparked her deep interest in startups and venture investing.</p>
 					<p>Outside of work, Disha enjoys traveling, road trips, and playing tennis. She loves networking and you can reach out to her at <a href="mailto:disha@allincapital.vc">disha@allincapital.vc</a>!</p>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
-		
-		<div id="teambio-05">
+		</dialog>
+
+		<dialog id="teambio-05">
 			<div class="team-bio-popup">
 				<div class="popup">
-					<img src="images/associate-simran-img@3x.png" type="image/png" alt="Simran Patel" width="160px" />
+					<img loading="lazy" src="/images/associate-simran-img@3x.png" type="image/png" alt="Simran Patel" width="160px" />
 					<h3>Simran Patel</h3>
 					<span class="designation">Vice President</span>
 					<ul class="social-icon">
-					    <li><a href="https://www.linkedin.com/in/simran-patel-1025ab87/" target="_blank" aria-label="Simran Patel on LinkedIn"><img src="images/icon-linkedin-circle.svg" alt="" /></a></li>
+					    <li><a href="https://www.linkedin.com/in/simran-patel-1025ab87/" target="_blank" aria-label="Simran Patel on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
 					</ul>
 					<p>Simran started her career as a Commercial Disputes lawyer at a Disputes (Band 1) law firm where she was engaged in handling Arbitrations and Commercial Disputes. She then switched to a Tier 1 Corporate law firm where she advised on Cross-Border M&A transactions and was involved in Risk and Entry-Barrier advisory. Parallelly, she started a Startup Podcast, where she interviewed founders of Consumer facing startups.</p>
 					<p>Beyond work, Simran loves to get in a workout, play Badminton and watch Cricket (just not test cricket!). She loves to entertain and host friends at home and takes total pressure to impress. You can reach her at <a href="mailto:simran@allincapital.vc">simran@allincapital.vc</a>!</p>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
-		
-		<div id="teambio-06">
+		</dialog>
+
+		<dialog id="teambio-06">
 			<div class="team-bio-popup">
 				<div class="popup">
-					<img src="images/finance-lead-trupti-img@3x.png" type="image/png" alt="Trupti Sawant" width="160px" />
+					<img loading="lazy" src="/images/finance-lead-trupti-img@3x.png" type="image/png" alt="Trupti Sawant" width="160px" />
 					<h3>Trupti Sawant</h3>
 					<span class="designation">Finance Lead</span>
 					<p>Trupti has over a decade of experience in accounting, fund operations, and financial management. She oversees end-to-end fund accounting for Alternative Investment Funds (AIF), regulatory compliance, and investor coordination.</p>
 					<p>Trupti holds an Inter CA qualification, and has previously worked with firms like India Quotient and ZemeFresh, demonstrating her versatility across both investment and startup ecosystems. With strong expertise in taxation, regulatory filings, and financial reporting, she brings precision and deep insight to every aspect of financial administration. Outside of work, Trupti enjoys travelling and exploring new experiences.</p>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="teambio-07">
+		<dialog id="teambio-07">
 			<div class="team-bio-popup">
 				<div class="popup">
-					<img src="images/analyst-aarjav-img@3x.png" type="image/png" alt="Aarjav Shah" width="160px" />
+					<img loading="lazy" src="/images/analyst-aarjav-img@3x.png" type="image/png" alt="Aarjav Shah" width="160px" />
 					<h3>Aarjav Shah</h3>
 					<span class="designation">Analyst</span>
 					<p>Aarjav joined All In Capital as an intern in 2026, where he focuses on AI and deeptech investments. Before joining All In, he was part of the founding team at Build AI (raised $22 million). He also founded Asterix, where he runs frontier hacker house for AI across India, Europe, and SF, backed by executives from Reddit, McKinsey, Apple, and other leading organizations.</p>
 					<p>Originally from Gujarat, Aarjav has been curious about technology and robotics from a young age, teaching himself to code and build things early on. His passion for building started in school and has continued to shape his journey in technology and startups.</p>
 					<p>Outside of work, Aarjav enjoys playing pickleball, going for drives, and listening to music. You can reach him at <a href="mailto:aarjav@allincapital.vc">aarjav@allincapital.vc</a>!</p>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="teambio-08">
+		<dialog id="teambio-08">
 			<div class="team-bio-popup">
 				<div class="popup">
-					<img src="images/analyst-aditya2-img@3x.png" type="image/png" alt="Aditya Singh" width="160px" />
+					<img loading="lazy" src="/images/analyst-aditya2-img@3x.png" type="image/png" alt="Aditya Singh" width="160px" />
 					<h3>Aditya Singh</h3>
 					<span class="designation">Analyst</span>
 					<ul class="social-icon">
-						<li><a href="https://x.com/slightly_aditya" target="_blank" aria-label="Aditya Singh on X (Twitter)"><img src="images/icon-twitter-circle.svg" alt="" /></a></li>
+						<li><a href="https://x.com/slightly_aditya" target="_blank" aria-label="Aditya Singh on X (Twitter)"><img src="/images/icon-twitter-circle.svg" alt="" /></a></li>
 					</ul>
 					<p>Aditya joined All In Capital in 2026, where he focuses on investments in deeptech, with a particular fascination for space and rockets. Prior to All In, he worked with the M&amp;A team at Hexa (I Squared Capital) and was a Student Investment Partner at Campus Fund, where he did a deal in space-tech photonics.</p>
 					<p>He holds a degree in Electronics from BITS Pilani. During his time at BITS, he conducted research across the Electronics &amp; Math departments, exploring memristive memory devices and financial mathematics. His academic work also included an optimization-focused thesis applying mathematical modelling to renewable energy project financing. He also worked as a Quantitative Research Consultant at WorldQuant.</p>
 					<p>Outside of work, he enjoys shitposting on Twitter, following football as a lifelong Real Madrid fan, and admiring pretty much anything produced by A24. You can reach him at <a href="mailto:adityasingh2@allincapital.vc">adityasingh2@allincapital.vc</a>!</p>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="teambio-09">
+		<dialog id="teambio-09">
 			<div class="team-bio-popup">
 				<div class="popup">
-					<img src="images/director-siddharth-img@3x.png" type="image/png" alt="Siddharth Dialani" width="160px" />
+					<img loading="lazy" src="/images/director-siddharth-img@3x.png" type="image/png" alt="Siddharth Dialani" width="160px" />
 					<h3>Siddharth Dialani</h3>
-					<span class="designation">Director of Portfolio Support</span>
-					<p>Siddharth is Director of Portfolio Support at All In Capital. He is a graduate of IIT Madras (2015 batch), with a B.Tech and M.Tech in Biotechnology, a Forbes 30 Under 30 honoree, and the founder of Bharat Agri.</p>
+					<span class="designation">Director</span>
+					<p>Siddharth is a Director at All In Capital. He is a graduate of IIT Madras (2015 batch), with a B.Tech and M.Tech in Biotechnology, a Forbes 30 Under 30 honoree, and the founder of Bharat Agri.</p>
 					<p>During 2014-15, he got interested in the nation's growth story and wanted to contribute to the country's economic development. The fact that agriculture is not only the largest industry in India in terms of the population it employs, but also the weakest link, got him excited about building Bharat Agri.</p>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="partnerbio-01">
+		<dialog id="partnerbio-01">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img src="images/partner-img-01@1x.png"
-						srcset="images/partner-img-01@3x.png 360w, images/partner-img-01@2x.png 240w, images/partner-img-01@1x.png 120w"
+					<img loading="lazy" src="/images/partner-img-01@1x.png"
+						srcset="/images/partner-img-01@3x.png 360w, /images/partner-img-01@2x.png 240w, /images/partner-img-01@1x.png 120w"
 						alt="Farid Ahsan" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Farid Ahsan</h3>
 					<span class="designation">Founder, ShareChat</span>
 					<ul class="social-icon">
-						<li><a href="https://www.linkedin.com/in/faridahsan/" target="_blank" aria-label="Farid Ahsan on LinkedIn"><img src="images/icon-linkedin-circle.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/in/faridahsan/" target="_blank" aria-label="Farid Ahsan on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
 					</ul>
 					<!-- <p>Farid's expertise lies in Consumer Tech and Content. He graduated from IIT Kanpur.</p> -->
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="partnerbio-02">
+		<dialog id="partnerbio-02">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img src="images/partner-img-02@1x.png"
-						srcset="images/partner-img-02@3x.png 360w, images/partner-img-02@2x.png 240w, images/partner-img-02@1x.png 120w"
+					<img loading="lazy" src="/images/partner-img-02@1x.png"
+						srcset="/images/partner-img-02@3x.png 360w, /images/partner-img-02@2x.png 240w, /images/partner-img-02@1x.png 120w"
 						alt="Vidit Aatrey" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Vidit Aatrey</h3>
 					<span class="designation">Founder, Meesho</span>
 					<ul class="social-icon">
-						<li><a href="https://www.linkedin.com/in/vidit-aatrey-a3639120/" target="_blank" aria-label="Vidit Aatrey on LinkedIn"><img src="images/icon-linkedin-circle.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/in/vidit-aatrey-a3639120/" target="_blank" aria-label="Vidit Aatrey on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
 					</ul>
 					<!-- <p>Vidit's expertise lies in Marketplaces and Consumer Tech. He graduated from IIT Delhi.</p> -->
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="partnerbio-03">
+		<dialog id="partnerbio-03">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img src="images/partner-img-03@1x.png"
-						srcset="images/partner-img-03@3x.png 360w, images/partner-img-03@2x.png 240w, images/partner-img-03@1x.png 120w"
+					<img loading="lazy" src="/images/partner-img-03@1x.png"
+						srcset="/images/partner-img-03@3x.png 360w, /images/partner-img-03@2x.png 240w, /images/partner-img-03@1x.png 120w"
 						alt="Aprameya Radhakrishna" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Aprameya Radhakrishna</h3>
 					<span class="designation">Founder, Koo &amp; TFS</span>
 					<ul class="social-icon">
-						<li><a href="https://www.linkedin.com/in/aprameyaradhakrishna/" target="_blank" aria-label="Aprameya Radhakrishna on LinkedIn"><img src="images/icon-linkedin-circle.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/in/aprameyaradhakrishna/" target="_blank" aria-label="Aprameya Radhakrishna on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
 					</ul>
 					<!-- <p>Aprameya's expertise lies in Marketplaces and Social Networks. He graduated from IIM Ahmedabad.</p> -->
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="partnerbio-04">
+		<dialog id="partnerbio-04">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img src="images/partner-img-04@1x.png"
-						srcset="images/partner-img-04@3x.png 360w, images/partner-img-04@2x.png 240w, images/partner-img-04@1x.png 120w"
+					<img loading="lazy" src="/images/partner-img-04@1x.png"
+						srcset="/images/partner-img-04@3x.png 360w, /images/partner-img-04@2x.png 240w, /images/partner-img-04@1x.png 120w"
 						alt="Srikrishnan Ganesan" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Srikrishnan Ganesan</h3>
 					<span class="designation">Founder, RocketLane</span>
 					<ul class="social-icon">
-						<li><a href="https://www.linkedin.com/in/srikrishnang/" target="_blank" aria-label="Srikrishnan Ganesan on LinkedIn"><img src="images/icon-linkedin-circle.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/in/srikrishnang/" target="_blank" aria-label="Srikrishnan Ganesan on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
 					</ul>
 					<!-- <p>Srikrishnan's expertise lies in SaaS and Deep Tech. He graduated from IIM Bangalore.</p> -->
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="partnerbio-05">
+		<dialog id="partnerbio-05">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img src="images/partner-img-05@1x.png"
-						srcset="images/partner-img-05@3x.png 360w, images/partner-img-05@2x.png 240w, images/partner-img-05@1x.png 120w"
+					<img loading="lazy" src="/images/partner-img-05@1x.png"
+						srcset="/images/partner-img-05@3x.png 360w, /images/partner-img-05@2x.png 240w, /images/partner-img-05@1x.png 120w"
 						alt="Farooq Adam" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Farooq Adam</h3>
 					<span class="designation">Founder, Fynd</span>
 					<ul class="social-icon">
-						<li><a href="https://www.linkedin.com/in/farooqadam/" target="_blank" aria-label="Farooq Adam on LinkedIn"><img src="images/icon-linkedin-circle.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/in/farooqadam/" target="_blank" aria-label="Farooq Adam on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
 					</ul>
 					<!-- <p>Farooq's expertise lies in B2B enablers and Consumer Tech. He graduated from IIT Bombay.</p> -->
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="partnerbio-06">
+		<dialog id="partnerbio-06">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img src="images/partner-img-06@1x.png"
-						srcset="images/partner-img-06@3x.png 360w, images/partner-img-06@2x.png 240w, images/partner-img-06@1x.png 120w"
+					<img loading="lazy" src="/images/partner-img-06@1x.png"
+						srcset="/images/partner-img-06@3x.png 360w, /images/partner-img-06@2x.png 240w, /images/partner-img-06@1x.png 120w"
 						alt="Shubh Malhotra" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Shubh Malhotra</h3>
 					<span class="designation">Founder, Mobile Premier League</span>
 					<ul class="social-icon">
-						<li><a href="https://www.linkedin.com/in/shubhmalhotra/" target="_blank" aria-label="Shubh Malhotra on LinkedIn"><img src="images/icon-linkedin-circle.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/in/shubhmalhotra/" target="_blank" aria-label="Shubh Malhotra on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
 					</ul>
 					<!-- <p>Shubh's expertise lies in gaming. He graduated from BITS Pilani.</p> -->
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="partnerbio-07">
+		<dialog id="partnerbio-07">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img src="images/partner-img-07@1x.png"
-						srcset="images/partner-img-07@3x.png 360w, images/partner-img-07@2x.png 240w, images/partner-img-07@1x.png 120w"
+					<img loading="lazy" src="/images/partner-img-07@1x.png"
+						srcset="/images/partner-img-07@3x.png 360w, /images/partner-img-07@2x.png 240w, /images/partner-img-07@1x.png 120w"
 						alt="Harsh Shah" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Harsh Shah</h3>
 					<span class="designation">Founder, Fynd</span>
 					<ul class="social-icon">
-						<li><a href="https://www.linkedin.com/in/harshshah/" target="_blank" aria-label="Harsh Shah on LinkedIn"><img src="images/icon-linkedin-circle.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/in/harshshah/" target="_blank" aria-label="Harsh Shah on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
 					</ul>
 					<!-- <p>Harsh's expertise lies in B2B enablers and Consumer Tech. He graduated from IIT Bombay.</p> -->
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="partnerbio-08">
+		<dialog id="partnerbio-08">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img src="images/partner-img-08@1x.png"
-						srcset="images/partner-img-08@3x.png 360w, images/partner-img-08@2x.png 240w, images/partner-img-08@1x.png 120w"
+					<img loading="lazy" src="/images/partner-img-08@1x.png"
+						srcset="/images/partner-img-08@3x.png 360w, /images/partner-img-08@2x.png 240w, /images/partner-img-08@1x.png 120w"
 						alt="Harpreet Grover" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Harpreet Grover</h3>
 					<span class="designation">Founder, Co Cubes</span>
 					<ul class="social-icon">
-						<li><a href="https://www.linkedin.com/in/hsgrover/" target="_blank" aria-label="Harpreet Grover on LinkedIn"><img src="images/icon-linkedin-circle.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/in/hsgrover/" target="_blank" aria-label="Harpreet Grover on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
 					</ul>
 					<!-- <p>Harpreet's expertise lies in Ed Tech and HR Tech. He graduated from IIT Bombay.</p> -->
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="partnerbio-09">
+		<dialog id="partnerbio-09">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img src="images/partner-img-09@1x.png"
-						srcset="images/partner-img-09@3x.png 360w, images/partner-img-09@2x.png 240w, images/partner-img-09@1x.png 120w"
+					<img loading="lazy" src="/images/partner-img-09@1x.png"
+						srcset="/images/partner-img-09@3x.png 360w, /images/partner-img-09@2x.png 240w, /images/partner-img-09@1x.png 120w"
 						alt="Pravin Jadav" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Pravin Jadav</h3>
 					<span class="designation">Founder, DhanApp</span>
 					<ul class="social-icon">
-						<li><a href="https://www.linkedin.com/in/pravinj/" target="_blank" aria-label="Pravin Jadav on LinkedIn"><img src="images/icon-linkedin-circle.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/in/pravinj/" target="_blank" aria-label="Pravin Jadav on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
 					</ul>
 					<!-- <p>Pravin's expertise lies in FinTech. He graduated from Sardar Patel College of Engineering.</p> -->
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="partnerbio-10">
+		<dialog id="partnerbio-10">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img src="images/partner-img-10@1x.png"
-						srcset="images/partner-img-10@3x.png 360w, images/partner-img-10@2x.png 240w, images/partner-img-10@1x.png 120w"
+					<img loading="lazy" src="/images/partner-img-10@1x.png"
+						srcset="/images/partner-img-10@3x.png 360w, /images/partner-img-10@2x.png 240w, /images/partner-img-10@1x.png 120w"
 						alt="Pawan Gupta" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Pawan Gupta</h3>
 					<span class="designation">Founder, Fashinza</span>
 					<ul class="social-icon">
-						<li><a href="https://www.linkedin.com/in/pawaniitd/" target="_blank" aria-label="Pawan Gupta on LinkedIn"><img src="images/icon-linkedin-circle.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/in/pawaniitd/" target="_blank" aria-label="Pawan Gupta on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
 					</ul>
 					<!-- <p>Pawan's expertise lies in B2B. He graduated from IIT Delhi.</p> -->
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="partnerbio-11">
+		<dialog id="partnerbio-11">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img src="images/partner-img-11@1x.png"
-						srcset="images/partner-img-11@3x.png 360w, images/partner-img-11@2x.png 240w, images/partner-img-11@1x.png 120w"
+					<img loading="lazy" src="/images/partner-img-11@1x.png"
+						srcset="/images/partner-img-11@3x.png 360w, /images/partner-img-11@2x.png 240w, /images/partner-img-11@1x.png 120w"
 						alt="Deepak Diwakar" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Deepak Diwakar</h3>
 					<span class="designation">Co-founder, Mindtickle</span>
 					<ul class="social-icon">
-						<li><a href="https://www.linkedin.com/in/ddeepak/" target="_blank" aria-label="Deepak Diwakar on LinkedIn"><img src="images/icon-linkedin-circle.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/in/ddeepak/" target="_blank" aria-label="Deepak Diwakar on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
 					</ul>
 					<!-- <p>Deepak's expertise lies in SaaS and Deep Tech. He graduated from IIT Bombay.</p> -->
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="partnerbio-12">
+		<dialog id="partnerbio-16">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img src="images/partner-img-12@1x.png"
-						srcset="images/partner-img-12@3x.png 360w, images/partner-img-12@2x.png 240w, images/partner-img-12@1x.png 120w"
-						alt="Gireesh Subramanium" type="image/png" sizes="120px" class="partner-img" />
-					<h3>Gireesh Subramanium</h3>
-					<span class="designation">CPO, Zeta</span>
+					<img loading="lazy" src="/images/partner-img-16@1x.png"
+						srcset="/images/partner-img-16@3x.png 360w, /images/partner-img-16@2x.png 240w, /images/partner-img-16@1x.png 120w"
+						alt="Saurya Prakash Sinha" type="image/png" sizes="120px" class="partner-img" />
+					<h3>Saurya Prakash Sinha</h3>
+					<span class="designation">Founder, Recko</span>
 					<ul class="social-icon">
-						<li><a href="https://www.linkedin.com/in/gireeshsubramaniam/" target="_blank" aria-label="Gireesh Subramanium on LinkedIn"><img src="images/icon-linkedin-circle.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/in/saurya-prakash-sinha-19aab521" target="_blank" aria-label="Saurya Prakash Sinha on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
 					</ul>
-					<!-- <p>Gireesh's expertise lies in SaaS and Deep Tech. He graduated from IIT Bombay.</p> -->
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="partnerbio-13">
+		<dialog id="partnerbio-17">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img src="images/partner-img-13@1x.png"
-						srcset="images/partner-img-13@3x.png 360w, images/partner-img-13@2x.png 240w, images/partner-img-13@1x.png 120w"
+					<img loading="lazy" src="/images/partner-img-17@1x.png"
+						srcset="/images/partner-img-17@3x.png 360w, /images/partner-img-17@2x.png 240w, /images/partner-img-17@1x.png 120w"
+						alt="Sriharsha Majety" type="image/png" sizes="120px" class="partner-img" />
+					<h3>Sriharsha Majety</h3>
+					<span class="designation">Founder, Swiggy</span>
+					<ul class="social-icon">
+						<li><a href="https://www.linkedin.com/in/sriharsha-m-563aa217" target="_blank" aria-label="Sriharsha Majety on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
+					</ul>
+				</div>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
+			</div>
+		</dialog>
+
+		<dialog id="partnerbio-18">
+			<div class="partner-bio-popup">
+				<div class="popup">
+					<img loading="lazy" src="/images/partner-img-18@1x.png"
+						srcset="/images/partner-img-18@3x.png 360w, /images/partner-img-18@2x.png 240w, /images/partner-img-18@1x.png 120w"
+						alt="Ishendra Agarwal" type="image/png" sizes="120px" class="partner-img" />
+					<h3>Ishendra Agarwal</h3>
+					<span class="designation">Founder, Giva</span>
+					<ul class="social-icon">
+						<li><a href="https://www.linkedin.com/in/ishendra-agarwal-23a91a55" target="_blank" aria-label="Ishendra Agarwal on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
+					</ul>
+				</div>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
+			</div>
+		</dialog>
+
+		<dialog id="partnerbio-19">
+			<div class="partner-bio-popup">
+				<div class="popup">
+					<img loading="lazy" src="/images/partner-img-19@1x.png"
+						srcset="/images/partner-img-19@3x.png 360w, /images/partner-img-19@2x.png 240w, /images/partner-img-19@1x.png 120w"
+						alt="Sangeet Agrawal" type="image/png" sizes="120px" class="partner-img" />
+					<h3>Sangeet Agrawal</h3>
+					<span class="designation">Founder, Mokobara</span>
+					<ul class="social-icon">
+						<li><a href="https://www.linkedin.com/in/sangeet-agrawal-2260734a" target="_blank" aria-label="Sangeet Agrawal on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
+					</ul>
+				</div>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
+			</div>
+		</dialog>
+
+		<dialog id="partnerbio-13">
+			<div class="partner-bio-popup">
+				<div class="popup">
+					<img loading="lazy" src="/images/partner-img-13@1x.png"
+						srcset="/images/partner-img-13@3x.png 360w, /images/partner-img-13@2x.png 240w, /images/partner-img-13@1x.png 120w"
 						alt="Pushkar Singh" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Pushkar Singh</h3>
 					<span class="designation">Founder, LetsTransport</span>
 					<ul class="social-icon">
-						<li><a href="https://www.linkedin.com/in/pushkar90/" target="_blank" aria-label="Pushkar Singh on LinkedIn"><img src="images/icon-linkedin-circle.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/in/pushkar90/" target="_blank" aria-label="Pushkar Singh on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
 					</ul>
 					<!-- <p>Pushkar's expertise lies in B2B and Logistics. He graduated from IIT Kharagpur.</p> -->
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="partnerbio-14">
+		<dialog id="partnerbio-14">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img src="images/partner-img-14@1x.png"
-						srcset="images/partner-img-14@3x.png 360w, images/partner-img-14@2x.png 240w, images/partner-img-14@1x.png 120w"
+					<img loading="lazy" src="/images/partner-img-14@1x.png"
+						srcset="/images/partner-img-14@3x.png 360w, /images/partner-img-14@2x.png 240w, /images/partner-img-14@1x.png 120w"
 						alt="Sudarshan Ravi" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Sudarshan Ravi</h3>
 					<span class="designation">Co-founder, LetsTransport</span>
 					<ul class="social-icon">
-						<li><a href="https://www.linkedin.com/in/ravisudarshan//" target="_blank" aria-label="Sudarshan Ravi on LinkedIn"><img src="images/icon-linkedin-circle.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/in/ravisudarshan//" target="_blank" aria-label="Sudarshan Ravi on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
 					</ul>
 					<!-- <p>Sudarshan's expertise lies in Product and Logistics. He graduated from IIT Kharagpur.</p> -->
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="partnerbio-15">
+		<dialog id="partnerbio-15">
 			<div class="partner-bio-popup">
 				<div class="popup">
-					<img src="images/partner-img-15@1x.png"
-						srcset="images/partner-img-15@3x.png 360w, images/partner-img-15@2x.png 240w, images/partner-img-15@1x.png 120w"
+					<img loading="lazy" src="/images/partner-img-15@1x.png"
+						srcset="/images/partner-img-15@3x.png 360w, /images/partner-img-15@2x.png 240w, /images/partner-img-15@1x.png 120w"
 						alt="Varun Sadana" type="image/png" sizes="120px" class="partner-img" />
 					<h3>Varun Sadana</h3>
 					<span class="designation">Founder, SuperTails</span>
 					<ul class="social-icon">
-						<li><a href="https://www.linkedin.com/in/vsadana/" target="_blank" aria-label="Varun Sadana on LinkedIn"><img src="images/icon-linkedin-circle.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/in/vsadana/" target="_blank" aria-label="Varun Sadana on LinkedIn"><img src="/images/icon-linkedin-circle.svg" alt="" /></a></li>
 					</ul>
 					<!-- <p>Varun's expertise lies in D2C and Consumer Tech. He graduated from IIM Lucknow.</p> -->
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
 	</div>
 
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-modal/0.9.1/jquery.modal.min.js"></script>
-	<script src="js/owl.carousel.min.js"></script>
-	<script src="js/lottie.min.js"></script>
-	<script src="js/common.js"></script>
-	<script src="js/home.js"></script>
-	<script src="js/accessibility.js"></script>
+
+
+	<script src="/js/lottie.min.js"></script>
+
+	<script src="/js/accessibility.js"></script>
 </body>
 
 </html>

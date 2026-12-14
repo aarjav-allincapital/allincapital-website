@@ -428,6 +428,22 @@ html:has(dialog[open]) { overflow: hidden; }
 .portfolio-card--title { font-size: clamp(19px,1.44vw,28px); letter-spacing: -.04em; font-weight: 555; }
 .portfolio-card .portfolio-card--title::after { content: ""; display: inline-block; width: .72em; height: .72em; float: right; margin-top: .28em; }
 .portfolio-card--category { font-size: .81em; line-height: 1.4; color: var(--muted); overflow-wrap: anywhere; }
+.portfolio-card--exited,
+.portfolio-card--inactive {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 1;
+  font: 570 clamp(10px,.75vw,12px)/1.2 var(--display);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  background: #fff;
+  padding: .35em .55em;
+  border-radius: 4px;
+  border: 1px solid currentColor;
+}
+.portfolio-card--exited { color: var(--signal); }
+.portfolio-card--inactive { color: var(--muted); }
 .portfolio-card--notes { display: none; }
 .past-portfolios { padding: 0 0 var(--space); }
 .past-portfolios--list ul { grid-template-columns: repeat(6,minmax(0,1fr)); }

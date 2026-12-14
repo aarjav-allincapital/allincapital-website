@@ -8,47 +8,36 @@
 	<meta name="description"
 		content="There are 3 ways you can apply for funding from All In – by reaching out to our Founder Angel Partners, reaching out to our portfolio founders, or by filling out our application form.">
 
-	<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-	<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-	<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-	<link rel="manifest" href="site.webmanifest">
-	<link rel="mask-icon" href="safari-pinned-tab.svg" color="#ff534f">
+	<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+	<link rel="manifest" href="/site.webmanifest">
+	<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#ff534f">
 	<meta name="msapplication-TileColor" content="#da532c">
-	<meta name="theme-color" content="#ffffff">
+	<meta name="theme-color" content="#f5f4ef">
 
 	<!-- CSS -->
-	<link rel="stylesheet" href="css/style.css" />
-	<link rel="stylesheet" href="css/accessibility.css" />
+
+	<link rel="stylesheet" href="/css/accessibility.css" />
 
 	<title>All In Capital | Apply Now</title>
+	<link rel="preload" href="/fonts/dm-sans/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="/css/edition.css">
+	<script defer src="/js/edition.js"></script>
 </head>
 
-<body class="portfolio-page">
+<body class="edition apply_now">
 	<a class="skip-link" href="#main-content">Skip to main content</a>
-	<header class="page-header">
-		<div class="container centered">
-			<a href="/" aria-label="All In Capital, home"><img src="images/logo.svg" alt="" /></a>
-		</div>
-		<div id="menu" role="navigation" aria-label="Main">
-			<div class="menu">
-				<ul class="main-links">
-					<li><a href="portfolio">Portfolio</a></li>
-					<li><a href="https://allindiacapital.substack.com/" target="_blank">Blog</a></li>
-					<li><a href="apply_now#faqs">FAQs</a></li>
-					<!--<li><a href="allstars">AllStars</a></li>-->
-					<li><a href="https://allstars.allincapital.vc">AllStars</a></li>
-					<li><a href="https://founders.allincapital.vc/jobs" target="_blank" rel="noopener noreferrer">Jobs</a></li>
-				</ul>
-				<ul class="social-icons">
-					<li><a href="https://instagram.com/allin_capital?igshid=YmMyMTA2M2Y=" target="_blank" aria-label="All In Capital on Instagram"><img
-								src="images/icon-instagram.svg" alt="" /></a></li>
-					<li><a href="https://twitter.com/All_IN_Capital" target="_blank" aria-label="All In Capital on X (Twitter)"><img src="images/icon-twitter.svg"
-								alt="" /></a></li>
-					<li><a href="https://www.linkedin.com/company/all-india-capital/" target="_blank" aria-label="All In Capital on LinkedIn"><img
-								src="images/icon-linkedin.svg" alt="" /></a></li>
-				</ul>
-			</div>
-		</div>
+	<header class="site-header" id="navbar">
+		<a href="/" class="site-brand" aria-label="All In Capital home"><img src="/images/logo.gif" alt="" width="101" height="84"></a>
+		<nav aria-label="Main" class="site-links">
+			<a href="/portfolio">Portfolio</a>
+			<a href="/#stories">Stories</a>
+			<a href="/#team">Team</a>
+			<a href="/thesis">Thesis</a>
+		</nav>
+		<a class="site-action" href="/apply_now">Apply <span class="ext" aria-hidden="true"></span></a>
+		<button class="directory-trigger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span></button>
 	</header>
 
 	<main id="main-content" tabindex="-1">
@@ -56,14 +45,14 @@
 			<h1>Three Ways to Pitch us</h1>
 			<div class="apply-boxes">
 				<a href="#apply-01" rel="modal:open">
-					<span class="apply-img"><img src="images/apply-img-01.svg" alt="" /></span>
+					<span class="apply-img"><img src="/images/apply-img-01.svg" alt="" /></span>
 					<div class="apply-box">
 						<h2>Reaching out to our Founder Angel Venture Partners</h2>
 						<p>Connect with and convince any of the Founder Angels from our Network to invest in your
 							startup. Even as less as $ 5,000. We will then most likely invest with them.</p>
 					</div>
 					<span class="read-more btn-primary btn">
-						<div class="marquee__inner" aria-hidden="true">
+						<div class="marquee__inner">
 							<span>Read More</span>
 							<span>Read More</span>
 							<span>Read More</span>
@@ -72,14 +61,14 @@
 					</span>
 				</a>
 				<a href="#apply-02" rel="modal:open">
-					<span class="apply-img"><img src="images/apply-img-02.svg" alt="" /></span>
+					<span class="apply-img"><img src="/images/apply-img-02.svg" alt="" /></span>
 					<div class="apply-box">
 						<h2>Reaching out to our <br />portfolio founders</h2>
 						<p>We love our portfolio founders, and if you happen know any of these 100+ teams, you can ping
 							them and ask them to introduce you to us.</p>
 					</div>
 					<span class="read-more btn-primary btn">
-						<div class="marquee__inner" aria-hidden="true">
+						<div class="marquee__inner">
 							<span>Read More</span>
 							<span>Read More</span>
 							<span>Read More</span>
@@ -88,14 +77,14 @@
 					</span>
 				</a>
 				<a href="#apply-03" rel="modal:open">
-					<span class="apply-img"><img src="images/apply-img-03.svg" alt="" /></span>
+					<span class="apply-img"><img src="/images/apply-img-03.svg" alt="" /></span>
 					<div class="apply-box">
 						<h2>Applying via our <br />Application Form</h2>
 						<p>We typically see 500+ deals every month and this form allows us to ensure that we give each
 							and every founder a fair shot. Each and every form is meticulously checked.</p>
 					</div>
 					<span class="read-more btn-primary btn">
-						<div class="marquee__inner" aria-hidden="true">
+						<div class="marquee__inner">
 							<span>Read More</span>
 							<span>Read More</span>
 							<span>Read More</span>
@@ -159,14 +148,21 @@
 				</div>
 			</section>
 
-			<footer class="container">
+			<footer class="site-footer">
+					<a class="footer-brand" href="/" aria-label="All In Capital home"><img src="/images/logo.svg" alt="" width="101" height="51"></a>
+					<nav aria-label="Footer"><a href="/portfolio">Portfolio</a><a href="/#team">Team</a><a href="/thesis">Thesis</a><a href="/apply_now">Apply</a><a href="/apply_now#faqs">FAQs</a><a href="https://allstars.allincapital.vc">AllStars</a><a href="https://founders.allincapital.vc/jobs" target="_blank" rel="noopener noreferrer">Jobs <span class="ext" aria-hidden="true"></span></a><a href="https://allindiacapital.substack.com/" target="_blank" rel="noopener noreferrer">Blog <span class="ext" aria-hidden="true"></span></a></nav>
+					<ul class="social-icons">
+						<li><a href="https://instagram.com/allin_capital?igshid=YmMyMTA2M2Y=" target="_blank" aria-label="All In Capital on Instagram"><img src="/images/icon-instagram.svg" alt="" /></a></li>
+						<li><a href="https://x.com/All_IN_Capital" target="_blank" aria-label="All In Capital on X (Twitter)"><img src="/images/icon-twitter.svg" alt="" /></a></li>
+						<li><a href="https://www.linkedin.com/company/all-india-capital/" target="_blank" aria-label="All In Capital on LinkedIn"><img src="/images/icon-linkedin.svg" alt="" /></a></li>
+					</ul>
 				<p>&copy; Copyright 2022, Allin Capital LLC</p>
 			</footer>
 		</section>
 	</main>
 
 	<div class="overlay">
-		<div id="apply-01">
+		<dialog id="apply-01">
 			<div class="apply-popup">
 				<div class="popup">
 					<h2>Reaching out to our Founder Angel Venture Partners</h2>
@@ -177,8 +173,8 @@
 					<p>If you want to improve your odds of a YES from All In Capital you can reach out to any of the
 						Venture Partners listed on the website and if you can convince them to invest even $5K in your
 						startup, we will most likely invest with them. Really!</p>
-					<a href="our_network" class="read-more btn-primary btn width_01" aria-label="See the Network">
-						<div class="marquee__inner" aria-hidden="true">
+					<a href="/our_network" class="read-more btn-primary btn width_01" aria-label="See the Network">
+						<div class="marquee__inner">
 							<span>See the Network</span>
 							<span>See the Network</span>
 							<span>See the Network</span>
@@ -186,11 +182,11 @@
 						</div>
 					</a>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="apply-02">
+		<dialog id="apply-02">
 			<div class="apply-popup">
 				<div class="popup">
 					<h2>Reaching out to our Portfolio Founders</h2>
@@ -201,7 +197,7 @@
 						are from our past portfolio. </p>
 					<a href="https://www.notion.so/Portfolio-Companies-400a8bab79f64d87a6eaef8efdf03ae7" target="_blank"
 						class="read-more btn-primary btn width_02" aria-label="See Our Portfolio">
-						<div class="marquee__inner" aria-hidden="true">
+						<div class="marquee__inner">
 							<span>See Our Portfolio</span>
 							<span>See Our Portfolio</span>
 							<span>See Our Portfolio</span>
@@ -209,24 +205,24 @@
 						</div>
 					</a>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="apply-03">
+		<dialog id="apply-03">
 			<div class="apply-popup">
 				<div class="popup">
 					<h2>Applying via our Application Form</h2>
 					<div class="mrgn">
 						<a href="https://superdm.com/kushal" target="_blank" rel="noopener noreferrer" class="read-more btn-primary btn width_03" aria-label="Go to application form">
-							<div class="marquee__inner" aria-hidden="true">
+							<div class="marquee__inner">
 								<span>Go to application form</span>
 								<span>Go to application form</span>
 								<span>Go to application form</span>
 								<span>Go to application form</span>
 							</div>
 						</a>
-						
+
 					</div>
 					<p>We typically see 500+ deals every month and this format allows us to ensure that we give each and
 						every founder a fair shot.</p>
@@ -246,17 +242,14 @@
 							target="_blank">See the Application Form questions</a></p>
 
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 	</div>
 
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-modal/0.9.1/jquery.modal.min.js"></script>
-	<script src="js/owl.carousel.min.js"></script>
-	<script src="js/lottie.min.js"></script>
-	<script src="js/common.js"></script>
-	<script src="js/accessibility.js"></script>
+
+
+	<script src="/js/accessibility.js"></script>
 </body>
 
 </html>

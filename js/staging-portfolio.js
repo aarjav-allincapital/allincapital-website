@@ -57,6 +57,7 @@ const parseCSV = (csvText) => {
       website: obj.website || '',
       sectors: obj.sectors || '',
       category: obj.category || '', // Add category field
+      status: obj.status || '',
       logo: obj.logos ? `/company_portfolio/${obj.logos}` : ''
     };
 
@@ -93,6 +94,13 @@ const readCSVFile = async () => {
   }
 };
 
+const statusOrder = (status) => {
+  const key = (status || '').trim().toLowerCase();
+  if (key === 'inactive') return 2;
+  if (key === 'exited') return 1;
+  return 0;
+};
+
 // Function to group data by category
 const groupByCategory = (data) => {
   const grouped = {};
@@ -104,6 +112,11 @@ const groupByCategory = (data) => {
       }
       grouped[item.category].push(item);
     }
+  });
+
+  // Active first, then exited, then all inactive together at the bottom
+  Object.keys(grouped).forEach(category => {
+    grouped[category].sort((a, b) => statusOrder(a.status) - statusOrder(b.status));
   });
   
   return grouped;
@@ -183,6 +196,17 @@ const createPortfolioCard = (item) => {
   portfolio_card_content.appendChild(portfolio_card_title);
   portfolio_card_content.appendChild(portfolio_card_category);
   portfolio_card_content.appendChild(portfolio_card_notes);
+
+  if (item.status) {
+    const status = item.status.trim();
+    const statusKey = status.toLowerCase();
+    if (statusKey === 'exited' || statusKey === 'inactive') {
+      const badge = document.createElement('span');
+      badge.classList.add(`portfolio-card--${statusKey}`);
+      badge.textContent = statusKey === 'exited' ? 'Exited' : 'Inactive';
+      portfolio_card.appendChild(badge);
+    }
+  }
 
   portfolio_card.appendChild(portfolio_card_logo);
   portfolio_card.appendChild(portfolio_card_content);

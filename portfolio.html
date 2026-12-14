@@ -7,95 +7,72 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
 	<meta name="description" content="We typically invest in the pre-seed and seed stages and back the best founders from India!">
 
-	<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-	<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-	<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-	<link rel="manifest" href="site.webmanifest">
-	<link rel="mask-icon" href="safari-pinned-tab.svg" color="#ff534f">
+	<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+	<link rel="manifest" href="/site.webmanifest">
+	<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#ff534f">
 	<meta name="msapplication-TileColor" content="#da532c">
-	<meta name="theme-color" content="#ffffff">
+	<meta name="theme-color" content="#f5f4ef">
 
 	<!-- CSS -->
-	<link rel="stylesheet" href="/css/style.css" />
-	<link rel="stylesheet" href="css/accessibility.css" />
+
+	<link rel="stylesheet" href="/css/accessibility.css" />
 
 	<title>Portfolio | All In Capital - Going all in on founders who go all in </title>
+	<link rel="preload" href="/fonts/dm-sans/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="/css/edition.css">
+	<script defer src="/js/edition.js"></script>
 </head>
 
-<body class="portfolio-page">
+<body class="edition portfolio">
 	<a class="skip-link" href="#main-content">Skip to main content</a>
-	<header class="page-header">
-		<div class="container">
-			<button type="button" class="btn btn-secondary main-menu" aria-controls="menu" aria-expanded="false" aria-label="Open menu">
-				<div class="marquee__inner" aria-hidden="true">
-					<span>Menu</span>
-					<span>Menu</span>
-					<span>Menu</span>
-					<span>Menu</span>
-				</div>
-			</button>
-			<button type="button" class="btn btn-secondary close-menu" aria-controls="menu" aria-expanded="true" aria-label="Close menu">
-				<div class="marquee__inner" aria-hidden="true">
-					<span>Close</span>
-					<span>Close</span>
-					<span>Close</span>
-					<span>Close</span>
-				</div>
-			</button>
-			<a href="/" aria-label="All In Capital, home"><img src="images/logo.svg" alt="" /></a>
-			<a href="apply_now" class="btn btn-primary apply" aria-label="Apply">
-				<div class="marquee__inner" aria-hidden="true">
-					<span>Apply</span>
-					<span>Apply</span>
-					<span>Apply</span>
-					<span>Apply</span>
-				</div>
-			</a>
-		</div>
-		<div id="menu" role="navigation" aria-label="Main">
-			<div class="menu">
-				<ul class="main-links">
-					<li><a href="portfolio">Portfolio</a></li>
-					<li><a href="https://allindiacapital.substack.com/" target="_blank">Blog</a></li>
-					<li><a href="apply_now#faqs">FAQs</a></li>
-					<!--<li><a href="allstars">AllStars</a></li>-->
-					<li><a href="https://allstars.allincapital.vc">AllStars</a></li>
-					<li><a href="https://founders.allincapital.vc/jobs" target="_blank" rel="noopener noreferrer">Jobs</a></li>
-				</ul>
-				<ul class="social-icons">
-					<li><a href="https://instagram.com/allin_capital?igshid=YmMyMTA2M2Y=" target="_blank" aria-label="All In Capital on Instagram"><img src="images/icon-instagram.svg" alt="instagram" /></a></li>
-					<li><a href="https://twitter.com/All_IN_Capital" target="_blank" aria-label="All In Capital on X (Twitter)"><img src="images/icon-twitter.svg" alt="twitter" /></a></li>
-					<li><a href="https://www.linkedin.com/company/all-india-capital/" target="_blank" aria-label="All In Capital on LinkedIn"><img src="images/icon-linkedin.svg" alt="linkedin" /></a></li>
-				</ul>
-			</div>
-		</div>
+	<header class="site-header" id="navbar">
+		<a href="/" class="site-brand" aria-label="All In Capital home"><img src="/images/logo.gif" alt="" width="101" height="84"></a>
+		<nav aria-label="Main" class="site-links">
+			<a href="/portfolio">Portfolio</a>
+			<a href="/#stories">Stories</a>
+			<a href="/#team">Team</a>
+			<a href="/thesis">Thesis</a>
+		</nav>
+		<a class="site-action" href="/apply_now">Apply <span class="ext" aria-hidden="true"></span></a>
+		<button class="directory-trigger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span></button>
 	</header>
 
 	<main id="main-content" tabindex="-1">
 		<section id="portfolios">
 			<div class="portfolio">
-				<h1>Portfolio</h1>
+				<div class="portfolio-heading">
+					<h1>Portfolio</h1>
+				</div>
+				<div class="portfolio-tools" hidden>
+					<label><span class="sr-only">Search portfolio by company or sector</span>
+						<input type="search" id="company-search" placeholder="Search by company or sector">
+					</label>
+					<label><span class="sr-only">Filter by fund</span><select id="fund-filter"><option value="">All funds</option></select></label>
+					<output id="company-count" aria-live="polite"></output>
+				</div>
 				<div class="portfolio-list portfolio-list_md">
 					<div id="portfolio-loader" class="loader" style="display: none;">
-						<img src="images/logo.gif" alt="All In" class="loader-logo">
+						<img src="/images/logo.gif" alt="All In" class="loader-logo">
 						<!-- <div class="loader-text">Loading...</div> -->
 					</div>
     				<!-- <a class="portfolio-card">
-    				    <div class="portfolio-card--logo"><img src="images/logo-meetrecord@1x.png" alt="MeetRecord"></div>
+    				    <div class="portfolio-card--logo"><img src="/images/logo-meetrecord@1x.png" alt="MeetRecord"></div>
     			        <div class="portfolio-card--content">
     			            <span class="portfolio-card--title">MeetRecord</span>
     			            <span class="portfolio-card--category">SAAS</span>
     			        </div>
     				</a>
     				<a class="portfolio-card">
-    				    <div class="portfolio-card--logo"><img src="images/logo-spiti@1x.png" alt="Spiti"></div>
+    				    <div class="portfolio-card--logo"><img src="/images/logo-spiti@1x.png" alt="Spiti"></div>
     				    <div class="portfolio-card--content">
     				        <span class="portfolio-card--title">Spiti</span>
     				        <span class="portfolio-card--category">SAAS</span>
     				    </div>
     				</a>
     				<a class="portfolio-card">
-    				    <div class="portfolio-card--logo"><img src="images/logo-suitable@1x.png" alt="Suitable"></div>
+    				    <div class="portfolio-card--logo"><img src="/images/logo-suitable@1x.png" alt="Suitable"></div>
     				    <div class="portfolio-card--content">
     				        <span class="portfolio-card--title">Suitable</span>
     				        <span class="portfolio-card--category">SAAS</span>
@@ -110,68 +87,58 @@
 			<div class="past-portfolios--list">
 				<ul>
 					<!--<li><a href="#portfolio-01-1" rel="modal:open">-->
-					<!--	<img src="images/logo-anar@1x.png" srcset="images/logo-anar@3x.png 480w, images/logo-anar@2x.png 320w, images/logo-anar@1x.png 160w" type="image/png" alt="Anar" sizes="160px" />-->
+					<!--	<img src="/images/logo-anar@1x.png" srcset="/images/logo-anar@3x.png 480w, /images/logo-anar@2x.png 320w, /images/logo-anar@1x.png 160w" type="image/png" alt="Anar" sizes="160px" />-->
 					<!--</a></li>-->
 					<li><a href="#portfolio-02" rel="modal:open">
-							<img src="images/logo-rocketlane@1x.png" srcset="images/logo-rocketlane@3x.png 480w, images/logo-rocketlane@2x.png 320w, images/logo-rocketlane@1x.png 160w" type="image/png" alt="Rocketlane" sizes="160px">
+							<img src="/images/logo-rocketlane@1x.png" srcset="/images/logo-rocketlane@3x.png 480w, /images/logo-rocketlane@2x.png 320w, /images/logo-rocketlane@1x.png 160w" type="image/png" alt="Rocketlane" sizes="160px">
 						</a></li>
 					<li><a href="#portfolio-03" rel="modal:open">
-						<img src="images/logo-wintwealth@1x.png" srcset="images/logo-wintwealth@3x.png 480w, images/logo-wintwealth@2x.png 320w, images/logo-wintwealth@1x.png 160w" type="image/png" alt="Wint Wealth" sizes="160px" />
+						<img src="/images/logo-wintwealth@1x.png" srcset="/images/logo-wintwealth@3x.png 480w, /images/logo-wintwealth@2x.png 320w, /images/logo-wintwealth@1x.png 160w" type="image/png" alt="Wint Wealth" sizes="160px" />
 					</a></li>
 					<li><a href="#portfolio-04" rel="modal:open">
-						<img src="images/logo-superk@1x.png" srcset="images/logo-superk@3x.png 480w, images/logo-superk@2x.png 320w, images/logo-superk@1x.png 160w" type="image/png" alt="Super K" sizes="160px" />
+						<img src="/images/logo-superk@1x.png" srcset="/images/logo-superk@3x.png 480w, /images/logo-superk@2x.png 320w, /images/logo-superk@1x.png 160w" type="image/png" alt="Super K" sizes="160px" />
 					</a></li>
-					<li><a href="#portfolio-05" rel="modal:open">
-						<img src="images/logo-mailmodo@1x.png"
-								srcset="images/logo-mailmodo@3x.png 480w, images/logo-mailmodo@2x.png 320w, images/logo-mailmodo@1x.png 160w"
-								type="image/png" alt="mailmodo" sizes="160px" />
-						</a></li>
 					<li><a href="#portfolio-06" rel="modal:open">
-							<img src="images/logo-fleetx@1x.png"
-								srcset="images/logo-fleetx@3x.png 480w, images/logo-fleetx@2x.png 320w, images/logo-fleetx@1x.png 160w"
+							<img src="/images/logo-fleetx@1x.png"
+								srcset="/images/logo-fleetx@3x.png 480w, /images/logo-fleetx@2x.png 320w, /images/logo-fleetx@1x.png 160w"
 								type="image/png" alt="FleetX" sizes="160px" />
 						</a></li>
 
-					<li><a href="#portfolio-07" rel="modal:open">
-							<img src="images/logo-fashinza@1x.png"
-								srcset="images/logo-fashinza@3x.png 480w, images/logo-fashinza@2x.png 320w, images/logo-fashinza@1x.png 160w"
-								type="image/png" alt="FASHINZA" sizes="160px" />
-						</a></li>
 					<li><a href="#portfolio-08" rel="modal:open">
-							<img src="images/logo-giva@1x.png"
-								srcset="images/logo-giva@3x.png 480w, images/logo-giva@2x.png 320w, images/logo-giva@1x.png 160w"
+							<img src="/images/logo-giva@1x.png"
+								srcset="/images/logo-giva@3x.png 480w, /images/logo-giva@2x.png 320w, /images/logo-giva@1x.png 160w"
 								type="image/png" alt="GIVA" sizes="160px" />
 						</a></li>
 					<!--<li><a href="#portfolio-09" rel="modal:open">-->
-					<!--		<img src="images/logo-revenuehero@1x.png"-->
-					<!--			srcset="images/logo-revenuehero@3x.png 480w, images/logo-revenuehero@2x.png 320w, images/logo-revenuehero@1x.png 160w"-->
+					<!--		<img src="/images/logo-revenuehero@1x.png"-->
+					<!--			srcset="/images/logo-revenuehero@3x.png 480w, /images/logo-revenuehero@2x.png 320w, /images/logo-revenuehero@1x.png 160w"-->
 					<!--			type="image/png" alt="RevenueHero" sizes="160px" />-->
 					<!--	</a></li>-->
-					<!--<li><a href="#portfolio-10" rel="modal:open">-->
-					<!--		<img src="images/logo-eplane@1x.png"-->
-					<!--			srcset="images/logo-eplane@3x.png 480w, images/logo-eplane@2x.png 320w, images/logo-eplane@1x.png 160w"-->
-					<!--			type="image/png" alt="eplane" sizes="160px" />-->
-					<!--	</a></li>-->
-					<li><a href="#portfolio-11" rel="modal:open">
-							<img src="images/logo-jaikisan@1x.png"
-								srcset="images/logo-jaikisan@3x.png 480w, images/logo-jaikisan@2x.png 320w, images/logo-jaikisan@1x.png 160w"
-								type="image/png" alt="Jai Kisan" sizes="160px" />
+					<li><a href="#portfolio-10" rel="modal:open">
+							<img src="/images/past-portfolio/eplane.png" type="image/png" alt="ePlane" />
 						</a></li>
 					<li><a href="#portfolio-12" rel="modal:open">
-							<img src="images/logo-rigi@1x.png"
-								srcset="images/logo-rigi@3x.png 480w, images/logo-rigi@2x.png 320w, images/logo-rigi@1x.png 160w"
+							<img src="/images/logo-rigi@1x.png"
+								srcset="/images/logo-rigi@3x.png 480w, /images/logo-rigi@2x.png 320w, /images/logo-rigi@1x.png 160w"
 								type="image/png" alt="Rigi" sizes="160px" />
 						</a></li>
 
-					<li><a href="#portfolio-13" rel="modal:open">
-							<img src="images/logo-questionbook@1x.png"
-								srcset="images/logo-questionbook@3x.png 480w, images/logo-questionbook@2x.png 320w, images/logo-questionbook@1x.png 160w"
-								type="image/png" alt="q." sizes="160px" />
-						</a></li>
 					<li><a href="#portfolio-14" rel="modal:open">
-							<img src="images/logo-unboxrobotics@1x.png"
-								srcset="images/logo-unboxrobotics@3x.png 480w, images/logo-unboxrobotics@2x.png 320w, images/logo-unboxrobotics@1x.png 160w"
+							<img src="/images/logo-unboxrobotics@1x.png"
+								srcset="/images/logo-unboxrobotics@3x.png 480w, /images/logo-unboxrobotics@2x.png 320w, /images/logo-unboxrobotics@1x.png 160w"
 								type="image/png" alt="Unbox Robotics" sizes="160px" />
+						</a></li>
+					<li><a href="#portfolio-15" rel="modal:open">
+							<img src="/images/past-portfolio/seekho.png" type="image/png" alt="Seekho" />
+						</a></li>
+					<li><a href="#portfolio-16" rel="modal:open">
+							<img src="/images/past-portfolio/bellatrix.png" type="image/png" alt="Bellatrix Aerospace" />
+						</a></li>
+					<li><a href="#portfolio-17" rel="modal:open">
+							<img src="/images/past-portfolio/anveshan.png" type="image/png" alt="Anveshan" />
+						</a></li>
+					<li><a href="#portfolio-18" rel="modal:open">
+							<img src="/images/past-portfolio/masterchow.png" type="image/png" alt="MasterChow" />
 						</a></li>
 
 				</ul>
@@ -187,7 +154,7 @@
 					    
 					    <a href="/broccoli_founder_story" class="founder-card">
                         	<div>
-                        		<img src="images/fs-banner-img-broccoli.png" type="image/png" alt="a" sizes="320px" />
+								<img src="/images/fs-banner-img-broccoli.png" type="image/png" alt="" sizes="320px" />
                         		<h3>Broccoli AI</h3>
                         		<p>True friends and mentors from Day 0</p>
                         	</div>
@@ -195,7 +162,7 @@
                         
                         <a href="/magma_founder_story" class="founder-card">
                         	<div>
-                        		<img src="images/fs-banner-img-magma.png" type="image/png" alt="a" sizes="320px" />
+								<img src="/images/fs-banner-img-magma.png" type="image/png" alt="" sizes="320px" />
                         		<h3>Magma</h3>
                         		<p>One of the first funds to take a bet on Magma in our first round</p>
                         	</div>
@@ -203,7 +170,7 @@
                         
                         <a href="/newme_founder_story" class="founder-card">
                         	<div>
-                        		<img src="images/fs-banner-img-newme.png" type="image/png" alt="a" sizes="320px" />
+								<img src="/images/fs-banner-img-newme.png" type="image/png" alt="" sizes="320px" />
                         		<h3>NewMe</h3>
                         		<p>Early conviction, steady guidance, and midnight friends.</p>
                         	</div>
@@ -211,47 +178,37 @@
                         
                         <a href="/piersight_founder_story" class="founder-card">
                         	<div>
-                        		<img src="images/fs-banner-img-piersight.png" type="image/png" alt="a" sizes="320px" />
+								<img src="/images/fs-banner-img-piersight.png" type="image/png" alt="" sizes="320px" />
                         		<h3>PierSight</h3>
                         		<p>From First call to Term sheet in 11 days</p>
                         	</div>
                         </a>
 
-						<!--<a href="masterchow_founder_story" class="founder-card">
+						<!--<a href="/masterchow_founder_story" class="founder-card">
 							<div>
-								<img src="images/card-img-01@1x.png"
-									srcset="images/card-img-01@3x.png 960w, images/card-img-01@2x.png 640w, images/card-img-01@1x.png 320w"
-									type="image/png" alt="a" sizes="320px" />
+								<img src="/images/card-img-01@1x.png"
+									srcset="/images/card-img-01@3x.png 960w, /images/card-img-01@2x.png 640w, /images/card-img-01@1x.png 320w"
+									type="image/png" alt="" sizes="320px" />
 								<h3>MasterChow</h3>
 								<p>Helped connect us to the lead investors of both our rounds!</p>
 							</div>
 						</a>
 
-						<a href="mailmodo_founder_story" class="founder-card">
+						<a href="/wint_wealth_founder_story" class="founder-card">
 							<div>
-								<img src="images/card-img-02@1x.png"
-									srcset="images/card-img-02@3x.png 960w, images/card-img-02@2x.png 640w, images/card-img-02@1x.png 320w"
-									type="image/png" alt="a" sizes="320px" />
-								<h3>MailModo</h3>
-								<p>From introduction to leading the pre-seed round, all in just 2 weeks</p>
-							</div>
-						</a>
-
-						<a href="wint_wealth_founder_story" class="founder-card">
-							<div>
-								<img src="images/card-img-03@1x.png"
-									srcset="images/card-img-03@3x.png 960w, images/card-img-03@2x.png 640w, images/card-img-03@1x.png 320w"
-									type="image/png" alt="a" sizes="320px" />
+								<img src="/images/card-img-03@1x.png"
+									srcset="/images/card-img-03@3x.png 960w, /images/card-img-03@2x.png 640w, /images/card-img-03@1x.png 320w"
+									type="image/png" alt="" sizes="320px" />
 								<h3>Wint Wealth</h3>
 								<p>Helping at every step of the journey</p>
 							</div>
 						</a>
 
-						<a href="anar_founder_story" class="founder-card">
+						<a href="/anar_founder_story" class="founder-card">
 							<div>
-								<img src="images/card-img-04@1x.png"
-									srcset="images/card-img-04@3x.png 960w, images/card-img-04@2x.png 640w, images/card-img-04@1x.png 320w"
-									type="image/png" alt="a" sizes="320px" />
+								<img src="/images/card-img-04@1x.png"
+									srcset="/images/card-img-04@3x.png 960w, /images/card-img-04@2x.png 640w, /images/card-img-04@1x.png 320w"
+									type="image/png" alt="" sizes="320px" />
 								<h3>Anar</h3>
 								<p>Smallest cheque turned out to be the largest value-add!</p>
 							</div>
@@ -263,17 +220,19 @@
 
 			<section class="apply-here container">
 				<h2>Let’s go all in together.</h2>
-				<a href="apply_now" class="strike">Apply here<div id="fp-06" class="lottie-imgs"> </div></a>
+				<a href="/apply_now" class="strike">Apply here<span id="fp-06" class="lottie-imgs" aria-hidden="true"></span></a>
 			</section>
 
-			<footer class="container">
+			<footer class="site-footer">
+					<a class="footer-brand" href="/" aria-label="All In Capital home"><img src="/images/logo.svg" alt="" width="101" height="51"></a>
+					<nav aria-label="Footer"><a href="/portfolio">Portfolio</a><a href="/#team">Team</a><a href="/thesis">Thesis</a><a href="/apply_now">Apply</a><a href="/apply_now#faqs">FAQs</a><a href="https://allstars.allincapital.vc">AllStars</a><a href="https://founders.allincapital.vc/jobs" target="_blank" rel="noopener noreferrer">Jobs <span class="ext" aria-hidden="true"></span></a><a href="https://allindiacapital.substack.com/" target="_blank" rel="noopener noreferrer">Blog <span class="ext" aria-hidden="true"></span></a></nav>
 				<ul class="social-icons">
 					<li><a href="https://instagram.com/allin_capital?igshid=YmMyMTA2M2Y=" target="_blank" aria-label="All In Capital on Instagram"><img
-								src="images/icon-instagram.svg" alt="" /></a></li>
-					<li><a href="https://twitter.com/All_IN_Capital" target="_blank" aria-label="All In Capital on X (Twitter)"><img src="images/icon-twitter.svg"
+								src="/images/icon-instagram.svg" alt="" /></a></li>
+					<li><a href="https://x.com/All_IN_Capital" target="_blank" aria-label="All In Capital on X (Twitter)"><img src="/images/icon-twitter.svg"
 								alt="" /></a></li>
 					<li><a href="https://www.linkedin.com/company/all-india-capital/" target="_blank" aria-label="All In Capital on LinkedIn"><img
-								src="images/icon-linkedin.svg" alt="" /></a></li>
+								src="/images/icon-linkedin.svg" alt="" /></a></li>
 				</ul>
 				<p>&copy; Copyright 2022, Allin Capital LLC</p>
 			</footer>
@@ -281,7 +240,7 @@
 	</main>
 
 	<div class="overlay">
-		<div id="portfolio-dynamic">
+		<dialog id="portfolio-dynamic">
 			<div class="portfolio-popup">
 				<div class="popup">
 					<img id="portfolio-dynamic-logo" src srcset alt="" sizes="160px" class="portfolio-img" />
@@ -292,14 +251,14 @@
 					<p id="portfolio-dynamic-notes"></p>
 					<a id="portfolio-dynamic-website" href target="_blank" class="hover-effect">View Website</a>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
-		<div id="portfolio-meetrecord">
+		</dialog>
+		<dialog id="portfolio-meetrecord">
 			<div class="portfolio-popup">
 				<div class="popup">
-					<img src="images/logo-meetrecord@1x.png"
-						srcset="images/logo-meetrecord@3x.png 480w, images/logo-meetrecord@2x.png 320w, images/logo-meetrecord@1x.png 160w"
+					<img src="/images/logo-meetrecord@1x.png"
+						srcset="/images/logo-meetrecord@3x.png 480w, /images/logo-meetrecord@2x.png 320w, /images/logo-meetrecord@1x.png 160w"
 						type="image/png" alt="MeetRecord" sizes="160px" class="portfolio-img" />
 					<div class="portfolio-card--content">
 						<span class="portfolio-card--title">MeetRecord</span>
@@ -312,15 +271,15 @@
 						serve, cost effective for SMEs.</p>
 					<a href="https://www.meetrecord.com/" target="_blank" class="hover-effect">View Website</a>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="portfolio-spiti">
+		<dialog id="portfolio-spiti">
 			<div class="portfolio-popup">
 				<div class="popup">
-					<img src="images/logo-spiti@1x.png"
-						srcset="images/logo-spiti@3x.png 480w, images/logo-spiti@2x.png 320w, images/logo-spiti@1x.png 160w"
+					<img src="/images/logo-spiti@1x.png"
+						srcset="/images/logo-spiti@3x.png 480w, /images/logo-spiti@2x.png 320w, /images/logo-spiti@1x.png 160w"
 						type="image/png" alt="Spiti.xyz" sizes="160px" class="portfolio-img" />
 					<div class="portfolio-card--content">
 						<span class="portfolio-card--title">Spiti.xyz</span>
@@ -331,15 +290,15 @@
 					</p>
 					<a href="https://spiti.xyz/" target="_blank" class="hover-effect">View Website</a>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="portfolio-suitable">
+		<dialog id="portfolio-suitable">
 			<div class="portfolio-popup">
 				<div class="popup">
-					<img src="images/logo-suitable@1x.png"
-						srcset="images/logo-suitable@3x.png 480w, images/logo-suitable@2x.png 320w, images/logo-suitable@1x.png 160w"
+					<img src="/images/logo-suitable@1x.png"
+						srcset="/images/logo-suitable@3x.png 480w, /images/logo-suitable@2x.png 320w, /images/logo-suitable@1x.png 160w"
 						type="image/png" alt="Suitable.ai" sizes="160px" class="portfolio-img" />
 					<div class="portfolio-card--content">
 						<span class="portfolio-card--title">Suitable.ai</span>
@@ -349,15 +308,15 @@
 					</p>
 					<a href="https://suitable.ai/" target="_blank" class="hover-effect">View Website</a>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="portfolio-01">
+		<dialog id="portfolio-01">
 			<div class="portfolio-popup">
 				<div class="popup">
-					<img src="images/logo-bitespeed@1x.png"
-						srcset="images/logo-bitespeed@3x.png 480w, images/logo-bitespeed@2x.png 320w, images/logo-bitespeed@1x.png 160w"
+					<img src="/images/logo-bitespeed@1x.png"
+						srcset="/images/logo-bitespeed@3x.png 480w, /images/logo-bitespeed@2x.png 320w, /images/logo-bitespeed@1x.png 160w"
 						type="image/png" alt="Bitespeed" sizes="160px" class="portfolio-img" />
 					<div class="portfolio-card--content">
 						<span class="portfolio-card--title">Bitespeed</span>
@@ -367,15 +326,15 @@
 						Abagnale – a fugitive who is running from Tom Hanks’ character, an FBI agent. </p>
 					<a href="#" class="hover-effect">View Website</a>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="portfolio-01-1">
+		<dialog id="portfolio-01-1">
 			<div class="portfolio-popup">
 				<div class="popup">
-					<img src="images/logo-anar@1x.png"
-						srcset="images/logo-anar@3x.png 480w, images/logo-anar@2x.png 320w, images/logo-anar@1x.png 160w"
+					<img src="/images/logo-anar@1x.png"
+						srcset="/images/logo-anar@3x.png 480w, /images/logo-anar@2x.png 320w, /images/logo-anar@1x.png 160w"
 						type="image/png" alt="Anar" sizes="160px" class="portfolio-img" />
 					<div class="portfolio-card--content">
 						<span class="portfolio-card--title">Anar</span>
@@ -386,15 +345,15 @@
 					</p>
 					<a href="https://anar.biz/" target="_blank" class="hover-effect">View Website</a>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="portfolio-02">
+		<dialog id="portfolio-02">
 			<div class="portfolio-popup">
 				<div class="popup">
-					<img src="images/logo-rocketlane@1x.png"
-						srcset="images/logo-rocketlane@3x.png 480w, images/logo-rocketlane@2x.png 320w, images/logo-rocketlane@1x.png 160w"
+					<img src="/images/logo-rocketlane@1x.png"
+						srcset="/images/logo-rocketlane@3x.png 480w, /images/logo-rocketlane@2x.png 320w, /images/logo-rocketlane@1x.png 160w"
 						type="image/png" alt="Rocketlane" sizes="160px" class="portfolio-img" />
 					<div class="portfolio-card--content">
 						<span class="portfolio-card--title">Rocketlane</span>
@@ -405,15 +364,15 @@
 					</p>
 					<a href="https://www.rocketlane.com/" target="_blank" class="hover-effect">View Website</a>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="portfolio-03">
+		<dialog id="portfolio-03">
 			<div class="portfolio-popup">
 				<div class="popup">
-					<img src="images/logo-wintwealth@1x.png"
-						srcset="images/logo-wintwealth@3x.png 480w, images/logo-wintwealth@2x.png 320w, images/logo-wintwealth@1x.png 160w"
+					<img src="/images/logo-wintwealth@1x.png"
+						srcset="/images/logo-wintwealth@3x.png 480w, /images/logo-wintwealth@2x.png 320w, /images/logo-wintwealth@1x.png 160w"
 						type="image/png" alt="Wint Wealth" sizes="160px" class="portfolio-img" />
 					<div class="portfolio-card--content">
 						<span class="portfolio-card--title">Wint Wealth</span>
@@ -423,15 +382,15 @@
 					</p>
 					<a href="https://www.wintwealth.com/" target="_blank" class="hover-effect">View Website</a>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="portfolio-04">
+		<dialog id="portfolio-04">
 			<div class="portfolio-popup">
 				<div class="popup">
-					<img src="images/logo-superk@1x.png"
-						srcset="images/logo-superk@3x.png 480w, images/logo-superk@2x.png 320w, images/logo-superk@1x.png 160w"
+					<img src="/images/logo-superk@1x.png"
+						srcset="/images/logo-superk@3x.png 480w, /images/logo-superk@2x.png 320w, /images/logo-superk@1x.png 160w"
 						type="image/png" alt="Super K" sizes="160px" class="portfolio-img" />
 					<div class="portfolio-card--content">
 						<span class="portfolio-card--title">SuperK</span>
@@ -443,32 +402,15 @@
 					</p>
 					<a href="https://www.superk.in/" target="_blank" class="hover-effect">View Website</a>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="portfolio-05">
+		<dialog id="portfolio-06">
 			<div class="portfolio-popup">
 				<div class="popup">
-					<img src="images/logo-mailmodo@1x.png"
-						srcset="images/logo-mailmodo@3x.png 480w, images/logo-mailmodo@2x.png 320w, images/logo-mailmodo@1x.png 160w"
-						type="image/png" alt="mailmodo" sizes="160px" class="portfolio-img" />
-					<div class="portfolio-card--content">
-						<span class="portfolio-card--title">Mailmodo</span>
-					</div>
-					<p>Mailmodo is an email marketing platform that empowers marketers to create “app-like” interactive
-						emails with no-coding required.</p>
-					<a href="https://www.mailmodo.com/" target="_blank" class="hover-effect">View Website</a>
-				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
-			</div>
-		</div>
-
-		<div id="portfolio-06">
-			<div class="portfolio-popup">
-				<div class="popup">
-					<img src="images/logo-fleetx@1x.png"
-						srcset="images/logo-fleetx@3x.png 480w, images/logo-fleetx@2x.png 320w, images/logo-fleetx@1x.png 160w"
+					<img src="/images/logo-fleetx@1x.png"
+						srcset="/images/logo-fleetx@3x.png 480w, /images/logo-fleetx@2x.png 320w, /images/logo-fleetx@1x.png 160w"
 						type="image/png" alt="FleetX" sizes="160px" class="portfolio-img" />
 					<div class="portfolio-card--content">
 						<span class="portfolio-card--title">Fleetx</span>
@@ -477,31 +419,15 @@
 						predictive analytics to help fleet owners improve their efficiency</p>
 					<a href="https://www.fleetx.io/" target="_blank" class="hover-effect">View Website</a>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="portfolio-07">
+		<dialog id="portfolio-08">
 			<div class="portfolio-popup">
 				<div class="popup">
-					<img src="images/logo-fashinza@1x.png"
-						srcset="images/logo-fashinza@3x.png 480w, images/logo-fashinza@2x.png 320w, images/logo-fashinza@1x.png 160w"
-						type="image/png" alt="FASHINZA" sizes="160px" class="portfolio-img" />
-					<div class="portfolio-card--content">
-						<span class="portfolio-card--title">Fashinza</span>
-					</div>
-					<p>Fashinza is a managed marketplace for the fashion supply chain.</p>
-					<a href="https://fashinza.com/" target="_blank" class="hover-effect">View Website</a>
-				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
-			</div>
-		</div>
-
-		<div id="portfolio-08">
-			<div class="portfolio-popup">
-				<div class="popup">
-					<img src="images/logo-giva@1x.png"
-						srcset="images/logo-giva@3x.png 480w, images/logo-giva@2x.png 320w, images/logo-giva@1x.png 160w"
+					<img src="/images/logo-giva@1x.png"
+						srcset="/images/logo-giva@3x.png 480w, /images/logo-giva@2x.png 320w, /images/logo-giva@1x.png 160w"
 						type="image/png" alt="GIVA" sizes="160px" class="portfolio-img" />
 					<div class="portfolio-card--content">
 						<span class="portfolio-card--title">Giva</span>
@@ -510,15 +436,15 @@
 						silver jewellery which they co-create with their customers.</p>
 					<a href="https://www.giva.co/" target="_blank" class="hover-effect">View Website</a>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="portfolio-09">
+		<dialog id="portfolio-09">
 			<div class="portfolio-popup">
 				<div class="popup">
-					<img src="images/logo-revenuehero@1x.png"
-						srcset="images/logo-revenuehero@3x.png 480w, images/logo-revenuehero@2x.png 320w, images/logo-revenuehero@1x.png 160w"
+					<img src="/images/logo-revenuehero@1x.png"
+						srcset="/images/logo-revenuehero@3x.png 480w, /images/logo-revenuehero@2x.png 320w, /images/logo-revenuehero@1x.png 160w"
 						type="image/png" alt="RevenueHero" sizes="160px" class="portfolio-img" />
 					<div class="portfolio-card--content">
 						<span class="portfolio-card--title">RevenueHero</span>
@@ -527,16 +453,14 @@
 						them.</p>
 					<a href="https://revenuehero.io/" target="_blank" class="hover-effect">View Website</a>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="portfolio-10">
+		<dialog id="portfolio-10">
 			<div class="portfolio-popup">
 				<div class="popup">
-					<img src="images/logo-eplane@1x.png"
-						srcset="images/logo-eplane@3x.png 480w, images/logo-eplane@2x.png 320w, images/logo-eplane@1x.png 160w"
-						type="image/png" alt="ePlane" sizes="160px" class="portfolio-img" />
+					<img src="/images/past-portfolio/eplane.png" type="image/png" alt="ePlane" class="portfolio-img" />
 					<div class="portfolio-card--content">
 						<span class="portfolio-card--title">ePlane</span>
 					</div>
@@ -547,34 +471,15 @@
 						lower the risk of road accidents.</p>
 					<a href="https://eplane.ai" target="_blank" class="hover-effect">View Website</a>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="portfolio-11">
+		<dialog id="portfolio-12">
 			<div class="portfolio-popup">
 				<div class="popup">
-					<img src="images/logo-jaikisan@1x.png"
-						srcset="images/logo-jaikisan@3x.png 480w, images/logo-jaikisan@2x.png 320w, images/logo-jaikisan@1x.png 160w"
-						type="image/png" alt="Jai Kisan" sizes="160px" class="portfolio-img" />
-					<div class="portfolio-card--content">
-						<span class="portfolio-card--title">Jai Kisan</span>
-					</div>
-					<p>Jai Kisan is a technology platform which focuses on providing credit as well as a suite of
-						financial products to the rural economy. It partners with equipment dealers, agriculture
-						retailers, collection centers and market linkage platforms, to directly provide credit to
-						farmers, working in the agriculture, poultry and dairy value chain.</p>
-					<a href="https://www.jai-kisan.com/" target="_blank" class="hover-effect">View Website</a>
-				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
-			</div>
-		</div>
-
-		<div id="portfolio-12">
-			<div class="portfolio-popup">
-				<div class="popup">
-					<img src="images/logo-rigi@1x.png"
-						srcset="images/logo-rigi@3x.png 480w, images/logo-rigi@2x.png 320w, images/logo-rigi@1x.png 160w"
+					<img src="/images/logo-rigi@1x.png"
+						srcset="/images/logo-rigi@3x.png 480w, /images/logo-rigi@2x.png 320w, /images/logo-rigi@1x.png 160w"
 						type="image/png" alt="Rigi" sizes="160px" class="portfolio-img" />
 					<div class="portfolio-card--content">
 						<span class="portfolio-card--title">Rigi</span>
@@ -584,32 +489,15 @@
 						monetisation of their communities.</p>
 					<a href="https://app.rigi.club/" target="_blank" class="hover-effect">View Website</a>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
 
-		<div id="portfolio-13">
+		<dialog id="portfolio-14">
 			<div class="portfolio-popup">
 				<div class="popup">
-					<img src="images/logo-questionbook@1x.png"
-						srcset="images/logo-questionbook@3x.png 480w, images/logo-questionbook@2x.png 320w, images/logo-questionbook@1x.png 160w"
-						type="image/png" alt="q." sizes="160px" class="portfolio-img" />
-					<div class="portfolio-card--content">
-						<span class="portfolio-card--title">QuestBook</span>
-					</div>
-					<p>Questbook is a Decentralized University where learning is always free. They create and curate
-						courses and communities in the Web 3.0 space</p>
-					<a href="https://www.questbook.app/" target="_blank" class="hover-effect">View Website</a>
-				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
-			</div>
-		</div>
-
-		<div id="portfolio-14">
-			<div class="portfolio-popup">
-				<div class="popup">
-					<img src="images/logo-unboxrobotics@1x.png"
-						srcset="images/logo-unboxrobotics@3x.png 480w, images/logo-unboxrobotics@2x.png 320w, images/logo-unboxrobotics@1x.png 160w"
+					<img src="/images/logo-unboxrobotics@1x.png"
+						srcset="/images/logo-unboxrobotics@3x.png 480w, /images/logo-unboxrobotics@2x.png 320w, /images/logo-unboxrobotics@1x.png 160w"
 						type="image/png" alt="q." sizes="160px" class="portfolio-img" />
 					<div class="portfolio-card--content">
 						<span class="portfolio-card--title">Unbox Robotics</span>
@@ -618,19 +506,74 @@
 						and radically improve their operations on-demand in a limited footprint and capital.</p>
 					<a href="https://unboxrobotics.com/" target="_blank" class="hover-effect">View Website</a>
 				</div>
-				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="images/icon-close.svg" alt="" /></a>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
 			</div>
-		</div>
+		</dialog>
+
+		<dialog id="portfolio-15">
+			<div class="portfolio-popup">
+				<div class="popup">
+					<img src="/images/past-portfolio/seekho.png" type="image/png" alt="Seekho" class="portfolio-img" />
+					<div class="portfolio-card--content">
+						<span class="portfolio-card--title">Seekho</span>
+					</div>
+					<p>Seekho is a short-form learning platform with thousands of videos across technology, money, business, and personal growth.</p>
+					<a href="https://seekho.in/" target="_blank" rel="noopener noreferrer" class="hover-effect">View Website</a>
+				</div>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
+			</div>
+		</dialog>
+
+		<dialog id="portfolio-16">
+			<div class="portfolio-popup">
+				<div class="popup">
+					<img src="/images/past-portfolio/bellatrix.png" type="image/png" alt="Bellatrix Aerospace" class="portfolio-img" />
+					<div class="portfolio-card--content">
+						<span class="portfolio-card--title">Bellatrix Aerospace</span>
+					</div>
+					<p>Bellatrix Aerospace develops advanced propulsion technologies and in-space mobility systems for satellites and orbital missions.</p>
+					<a href="https://bellatrix.aero/" target="_blank" rel="noopener noreferrer" class="hover-effect">View Website</a>
+				</div>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
+			</div>
+		</dialog>
+
+		<dialog id="portfolio-17">
+			<div class="portfolio-popup">
+				<div class="popup">
+					<img src="/images/past-portfolio/anveshan.png" type="image/png" alt="Anveshan" class="portfolio-img" />
+					<div class="portfolio-card--content">
+						<span class="portfolio-card--title">Anveshan</span>
+					</div>
+					<p>Anveshan is a farm-to-fork food brand making traditionally processed ghee, oils, staples, and superfoods with traceable sourcing.</p>
+					<a href="https://www.anveshan.farm/" target="_blank" rel="noopener noreferrer" class="hover-effect">View Website</a>
+				</div>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
+			</div>
+		</dialog>
+
+		<dialog id="portfolio-18">
+			<div class="portfolio-popup">
+				<div class="popup">
+					<img src="/images/past-portfolio/masterchow.png" type="image/png" alt="MasterChow" class="portfolio-img" />
+					<div class="portfolio-card--content">
+						<span class="portfolio-card--title">MasterChow</span>
+					</div>
+					<p>MasterChow makes restaurant-style Asian noodles, sauces, and condiments designed for quick cooking at home.</p>
+					<a href="https://masterchow.in/" target="_blank" rel="noopener noreferrer" class="hover-effect">View Website</a>
+				</div>
+				<a href="#" rel="modal:close" class="close-icon" aria-label="Close dialog"><img src="/images/icon-close.svg" alt="" /></a>
+			</div>
+		</dialog>
 
 	</div>
 
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-modal/0.9.1/jquery.modal.min.js"></script>
-	<script src="/js/owl.carousel.min.js"></script>
-	<script src="/js/lottie.min.js"></script>
-	<script src="/js/common.js"></script>
-	<script src="/js/portfolio.js"></script>
-	<script src="js/accessibility.js"></script>
+
+
+
+
+	<script src="/js/staging-portfolio.js"></script>
+	<script src="/js/accessibility.js"></script>
 </body>
 
 </html>
