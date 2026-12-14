@@ -32,8 +32,6 @@
       <div>
         <a href="${site('/apply_now#faqs')}">FAQs</a>
         <a href="${site('/our_network')}">Partner network</a>
-        <a href="${site('/founder-resources')}">Founder resources</a>
-        <a href="https://allindiacapital.substack.com/" target="_blank" rel="noopener noreferrer">Blog <span class="ext" aria-hidden="true"></span></a>
         <a href="${site('/#team')}">Team</a>
       </div>
     </nav>`;
