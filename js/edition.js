@@ -163,9 +163,9 @@
 
   // Keep native trackpad, touch, and keyboard scrolling in the story rails.
   document.querySelectorAll('.story-track, .stories-cards').forEach(track => {
-    const continuous = track.matches('.home #stories .story-track');
+    const sequential = track.matches('.home #stories .story-track');
     let originals;
-    if (continuous) {
+    if (sequential) {
       originals = [...track.children];
       originals.forEach(card => {
         const copy = card.cloneNode(true);
@@ -173,12 +173,12 @@
         copy.querySelectorAll('a,button').forEach(item => item.tabIndex = -1);
         track.append(copy);
       });
-      track.classList.add('continuous');
+      track.classList.add('sequential');
     }
 
     const controls = document.createElement('div');
     controls.className = 'rail';
-    controls.innerHTML = continuous
+    controls.innerHTML = sequential
       ? `<button data-play><span></span></button>`
       : `<button aria-label="Previous story"><span class="back"></span></button>
         <button aria-label="Next story"><span class="fwd"></span></button>
@@ -186,24 +186,36 @@
     track.before(controls);
     const play = controls.querySelector('[data-play]');
 
-    if (continuous) {
-      let frame;
-      let previousTime = 0;
-      const firstCopy = track.children[originals.length];
-      const cycleWidth = () => firstCopy.offsetLeft - track.firstElementChild.offsetLeft;
-      const move = time => {
-        if (!previousTime) previousTime = time;
-        track.scrollLeft += Math.min(time - previousTime, 50) * .035;
-        const width = cycleWidth();
-        if (width && track.scrollLeft >= width) track.scrollLeft -= width;
-        previousTime = time;
-        frame = requestAnimationFrame(move);
+    if (sequential) {
+      let timer;
+      let index = 0;
+      let paused = reduced.matches;
+      const position = item => item.offsetLeft - track.firstElementChild.offsetLeft;
+      const advance = () => {
+        index += 1;
+        track.scrollTo({ left: position(track.children[index]), behavior: 'smooth' });
+        if (index === originals.length) {
+          setTimeout(() => {
+            track.scrollLeft = 0;
+            index = 0;
+          }, 900);
+        }
       };
-      playback(track, play, 'founder stories', running => {
-        cancelAnimationFrame(frame);
-        previousTime = 0;
-        if (running) frame = requestAnimationFrame(move);
-      });
+      const schedule = () => {
+        clearTimeout(timer);
+        play.setAttribute('aria-pressed', String(paused));
+        play.setAttribute('aria-label', `${paused ? 'Play' : 'Pause'} founder stories`);
+        if (!paused && !document.hidden) {
+          timer = setTimeout(() => {
+            advance();
+            schedule();
+          }, 4000);
+        }
+      };
+      play.addEventListener('click', () => { paused = !paused; schedule(); });
+      reduced.addEventListener('change', () => { paused = reduced.matches; schedule(); });
+      document.addEventListener('visibilitychange', schedule);
+      schedule();
       return;
     }
 
