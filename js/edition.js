@@ -163,13 +163,51 @@
 
   // Keep native trackpad, touch, and keyboard scrolling in the story rails.
   document.querySelectorAll('.story-track, .stories-cards').forEach(track => {
+    const continuous = track.matches('.home #stories .story-track');
+    let originals;
+    if (continuous) {
+      originals = [...track.children];
+      originals.forEach(card => {
+        const copy = card.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        copy.querySelectorAll('a,button').forEach(item => item.tabIndex = -1);
+        track.append(copy);
+      });
+      track.classList.add('continuous');
+    }
+
     const controls = document.createElement('div');
     controls.className = 'rail';
-    controls.innerHTML = `<button aria-label="Previous story"><span class="back"></span></button>
-      <button aria-label="Next story"><span class="fwd"></span></button>
-      <button data-play><span></span></button>`;
+    controls.innerHTML = continuous
+      ? `<button data-play><span></span></button>`
+      : `<button aria-label="Previous story"><span class="back"></span></button>
+        <button aria-label="Next story"><span class="fwd"></span></button>
+        <button data-play><span></span></button>`;
     track.before(controls);
-    const [prev, next, play] = controls.children;
+    const play = controls.querySelector('[data-play]');
+
+    if (continuous) {
+      let frame;
+      let previousTime = 0;
+      const firstCopy = track.children[originals.length];
+      const cycleWidth = () => firstCopy.offsetLeft - track.firstElementChild.offsetLeft;
+      const move = time => {
+        if (!previousTime) previousTime = time;
+        track.scrollLeft += Math.min(time - previousTime, 50) * .035;
+        const width = cycleWidth();
+        if (width && track.scrollLeft >= width) track.scrollLeft -= width;
+        previousTime = time;
+        frame = requestAnimationFrame(move);
+      };
+      playback(track, play, 'founder stories', running => {
+        cancelAnimationFrame(frame);
+        previousTime = 0;
+        if (running) frame = requestAnimationFrame(move);
+      });
+      return;
+    }
+
+    const [prev, next] = controls.children;
     const limit = () => track.scrollWidth - track.clientWidth;
     const measure = () => { controls.hidden = limit() < 2; };
     new ResizeObserver(measure).observe(track);
@@ -202,10 +240,37 @@
         path: `/json/lf30_${file}.json`
       });
       animation.addEventListener('DOMLoaded', () => {
-        if (reduced.matches) animation.goToAndStop(animation.totalFrames * .65, true);
-        else new IntersectionObserver(([entry], observer) => {
-          if (entry.isIntersecting) { animation.play(); observer.disconnect(); }
+        let inView = false;
+        let started = false;
+        let replayTimer;
+        const repeats = i < 4;
+        const clearReplay = () => clearTimeout(replayTimer);
+        const scheduleReplay = () => {
+          clearReplay();
+          if (repeats && inView && !document.hidden && !reduced.matches) {
+            replayTimer = setTimeout(() => animation.goToAndPlay(0, true), 3800);
+          }
+        };
+        const syncAnimation = () => {
+          clearReplay();
+          if (reduced.matches) {
+            animation.goToAndStop(animation.totalFrames * .65, true);
+          } else if (!inView || document.hidden) {
+            animation.pause();
+          } else if (!started || animation.currentFrame < animation.totalFrames - 1) {
+            started = true;
+            animation.play();
+          } else {
+            scheduleReplay();
+          }
+        };
+        animation.addEventListener('complete', scheduleReplay);
+        new IntersectionObserver(([entry]) => {
+          inView = entry.isIntersecting;
+          syncAnimation();
         }).observe(container);
+        reduced.addEventListener('change', syncAnimation);
+        document.addEventListener('visibilitychange', syncAnimation);
       });
     });
   }

@@ -351,7 +351,9 @@ html:has(dialog[open]) { overflow: hidden; }
   display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 3 * 1.65vw) / 4); gap: 1.65vw;
   overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: thin;
 }
-.story-track:has(>:nth-child(5)) { grid-auto-columns: 28%; }
+.story-track.continuous { scroll-snap-type: none; scrollbar-width: none; }
+.story-track.continuous::-webkit-scrollbar { display: none; }
+.story-track:not(.continuous):has(>:nth-child(5)) { grid-auto-columns: 28%; }
 .founder-card { scroll-snap-align: start; display: block; }
 .founder-card:focus-visible { outline-offset: -3px; }
 .founder-card img { width: 100%; aspect-ratio: 664/426; object-fit: cover; clip-path: inset(1.5%); transition: clip-path .5s var(--ease); }
