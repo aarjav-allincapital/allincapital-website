@@ -431,6 +431,8 @@ html:has(dialog[open]) { overflow: hidden; }
 .popup>img[src$="/images/edition/scalio.png"],
 .popup>img[src$="/images/edition/plazza.png"],
 .popup>img[src$="/company_portfolio/lean.png"] { filter: invert(1); }
+.portfolio-card img[src$="/company_portfolio/arctan.png"] { width: 92%; height: clamp(112px, 10.4vw, 176px); }
+.popup>img[src$="/company_portfolio/arctan.png"] { width: min(78%, 240px); max-height: 180px; }
 .portfolio-card:hover img, .past-portfolios--list a:hover img { transform: scale(1.07); }
 .portfolio-card--content { display: grid; }
 .portfolio-card--title { font-size: clamp(19px,1.44vw,28px); letter-spacing: -.04em; font-weight: 555; }
@@ -620,6 +622,7 @@ html:has(dialog[open]) { overflow: hidden; }
   .portfolio-card--title { font-size: 17px; }
   .portfolio-card--logo { height: 108px; }
   .portfolio-card img, .past-portfolios--list img { height: 54px; }
+  .portfolio-card img[src$="/company_portfolio/arctan.png"] { height: 92px; }
   .portfolio-card--content { min-height: 64px; }
   .edition :is(#portfolios,#apply-now,#founder-resources,#our-network) h1 { font-size: 13vw; }
   .story h2 { font-size: 1.85em; }
