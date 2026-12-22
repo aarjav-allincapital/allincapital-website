@@ -58,7 +58,11 @@ const parseCSV = (csvText) => {
       sectors: obj.sectors || '',
       category: obj.category || '', // Add category field
       status: obj.status || '',
-      logo: obj.logos ? `/company_portfolio/${obj.logos}` : ''
+      logo: obj.logos
+        ? (/^(?:https?:)?\/\//i.test(obj.logos) || obj.logos.startsWith('/')
+          ? obj.logos
+          : `/company_portfolio/${obj.logos}`)
+        : ''
     };
 
     data.push(portfolioItem);
@@ -96,7 +100,6 @@ const readCSVFile = async () => {
 
 const statusOrder = (status) => {
   const key = (status || '').trim().toLowerCase();
-  if (key === 'inactive') return 2;
   if (key === 'exited') return 1;
   return 0;
 };
@@ -156,6 +159,7 @@ const createPortfolioCard = (item) => {
   portfolio_card.target = '_blank';
   portfolio_card.rel = 'noopener noreferrer'; // Security best practice
   portfolio_card.classList.add('portfolio-card');
+  portfolio_card.dataset.sectors = item.sectors;
 
   // no aria-label: the card is named by its own visible text
   portfolio_card.setAttribute('aria-haspopup', 'dialog');
@@ -167,7 +171,7 @@ const createPortfolioCard = (item) => {
   const fallback = () => { portfolio_card_logo.textContent = item.name.slice(0, 1); };
   if (item.logo) {
     const img = new Image();
-    img.loading = 'lazy';
+    img.loading = 'eager';
     img.decoding = 'async';
     img.alt = '';
     img.onerror = fallback;
@@ -200,10 +204,10 @@ const createPortfolioCard = (item) => {
   if (item.status) {
     const status = item.status.trim();
     const statusKey = status.toLowerCase();
-    if (statusKey === 'exited' || statusKey === 'inactive') {
+    if (statusKey === 'exited') {
       const badge = document.createElement('span');
-      badge.classList.add(`portfolio-card--${statusKey}`);
-      badge.textContent = statusKey === 'exited' ? 'Exited' : 'Inactive';
+      badge.classList.add('portfolio-card--exited');
+      badge.textContent = 'Exited';
       portfolio_card.appendChild(badge);
     }
   }
@@ -248,23 +252,36 @@ const showModal = () => {
   modal.scrollTop = 0;
 }
 
-function setupFilters() {
+function setupFilters(data) {
   const search = document.getElementById('company-search');
   const fund = document.getElementById('fund-filter');
+  const sector = document.getElementById('sector-filter');
   const count = document.getElementById('company-count');
   const groups = DOM.portfolio_list.querySelectorAll('.portfolio-category-section');
   fund.options.length = 1;
+  sector.options.length = 1;
   groups.forEach(group => fund.add(new Option(group.textContent, group.textContent)));
+  const sectors = [...new Set(data
+    .flatMap(item => item.sectors.split(','))
+    .map(item => item.trim())
+    .filter(Boolean))]
+    .sort((a, b) => a.localeCompare(b));
+  sectors.forEach(item => sector.add(new Option(item, item)));
 
   const filter = () => {
     const query = search.value.trim().toLowerCase();
     let total = 0;
     groups.forEach(group => {
-      const matches = !fund.value || group.textContent === fund.value;
+      const matchesFund = !fund.value || group.textContent === fund.value;
       const grid = group.nextElementSibling;
       let visible = 0;
       for (const card of grid.children) {
-        card.hidden = !matches || !card.textContent.toLowerCase().includes(query);
+        const cardSectors = (card.dataset.sectors || '')
+          .split(',')
+          .map(item => item.trim());
+        const matchesSector = !sector.value || cardSectors.includes(sector.value);
+        card.hidden = !matchesFund || !matchesSector ||
+          !card.textContent.toLowerCase().includes(query);
         if (!card.hidden) visible++;
       }
       group.hidden = grid.hidden = !visible;
@@ -272,7 +289,9 @@ function setupFilters() {
     });
     count.textContent = total ? `${total} ${total === 1 ? 'company' : 'companies'}` : 'No matching companies';
   };
-  search.oninput = fund.onchange = filter;
+  search.oninput = filter;
+  fund.onchange = filter;
+  sector.onchange = filter;
   search.closest('.portfolio-tools').hidden = false;
   filter();
 }
@@ -343,7 +362,7 @@ const renderPortfolioCompanies = async () => {
       }
     });
 
-    setupFilters();
+    setupFilters(data);
   } catch (error) {
     //console.error('Error rendering portfolio:', error);
     DOM.portfolio_list.innerHTML = '<p>Error loading portfolio data. Please check console for details.</p>';
